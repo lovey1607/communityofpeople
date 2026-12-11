@@ -41,8 +41,17 @@ export function CitySearch({ current, counts, onPick, onLocate, geoBusy, geoMsg,
   const [region, setRegion] = useState(() => initialRegion ?? regionOf(current));
   const [recent, setRecent] = useState<string[]>([]);
   const input = useRef<HTMLInputElement>(null);
+  const browse = useRef<HTMLElement>(null);
   useEffect(() => { setRecent(readRecent().filter((c) => (counts.get(c) ?? 0) > 0)); }, [counts]);
   useEffect(() => { const t = setTimeout(() => input.current?.focus({ preventScroll: true }), 60); return () => clearTimeout(t); }, []);
+  // Opened from a region pill: select that region and scroll its cities into
+  // view, otherwise the panel opens on "Popular" and the click looks ignored.
+  useEffect(() => {
+    if (!initialRegion) return;
+    setRegion(initialRegion);
+    const t = setTimeout(() => browse.current?.scrollIntoView({ block: 'start', behavior: 'smooth' }), 120);
+    return () => clearTimeout(t);
+  }, [initialRegion]);
 
   const pool = useMemo(() => ALL_CITIES.filter((c) => (counts.get(c) ?? 0) > 0), [counts]);
   const n = norm(q);
@@ -123,7 +132,7 @@ export function CitySearch({ current, counts, onPick, onLocate, geoBusy, geoMsg,
 
           {children}
 
-          <section className="cs-sec">
+          <section className="cs-sec" ref={browse}>
             <h4>Browse by region</h4>
             <div className="cs-tabs" role="tablist" aria-label="Regions">
               {regions.map((r) => (

@@ -136,7 +136,7 @@ export function Marketplace({ initial, lockCity = false, title, all, cityCounts:
       (err) => {
         const why = err.code === 1 ? 'Location permission declined — no problem.' : err.code === 3 ? 'Location timed out.' : 'Couldn’t get your location.';
         setGeo({ busy: false, msg: silent ? null : `${why} Pick your area instead.` });
-        if (!silent) setLocOpen(true);
+        if (!silent) { setLocRegion(null); setLocOpen(true); }
       },
       { timeout: 9000, maximumAge: 120000 },
     );
@@ -282,7 +282,7 @@ export function Marketplace({ initial, lockCity = false, title, all, cityCounts:
                 </label>
               </div>
               <div className="cop-ask" role="group" aria-label="Choose a city">
-                <button type="button" className="cop-citybtn" onClick={() => setLocOpen(true)} aria-haspopup="dialog" aria-label={`City: ${f.city}. Change city`}>
+                <button type="button" className="cop-citybtn" onClick={() => { setLocRegion(null); setLocOpen(true); }} aria-haspopup="dialog" aria-label={`City: ${f.city}. Change city`}>
                   <MapPin size={18} aria-hidden="true" />
                   <span className="txt"><b>{f.city}</b><small>{CITY_COUNTRY[f.city] ?? 'India'} · {cityCounts.get(f.city) ?? 0} communities</small></span>
                   <span className="chg">Change <ChevronDown size={15} aria-hidden="true" /></span>
@@ -337,7 +337,7 @@ export function Marketplace({ initial, lockCity = false, title, all, cityCounts:
               {originKind === 'geo' && <span className="live" aria-hidden="true" />}
               <span>{origin ? 'Near' : 'In'}</span>
               <span className="where">{origin ? origin.label : f.city}</span>
-              <button type="button" className="change" onClick={() => setLocOpen(true)}>Change</button>
+              <button type="button" className="change" onClick={() => { setLocRegion(null); setLocOpen(true); }}>Change</button>
             </div>
             <span className="desk">{chip('Women only', f.gender === 'women', () => update({ gender: f.gender === 'women' ? 'all' : 'women' }))}</span>
             <span className="desk">{chip('Free', f.price === 'free', () => update({ price: f.price === 'free' ? 'any' : 'free' }))}</span>
@@ -442,7 +442,7 @@ export function Marketplace({ initial, lockCity = false, title, all, cityCounts:
       {/* ─── Location picker ─── */}
       <AnimatePresence>
         {locOpen && (
-          <Overlay onClose={() => setLocOpen(false)} title="Choose your city" reduce={!!reduce} center>
+          <Overlay onClose={() => { setLocOpen(false); setLocRegion(null); }} title="Choose your city" reduce={!!reduce} center>
             <CitySearch current={f.city} counts={cityCounts} onPick={pickCity} onLocate={() => locate(false)} geoBusy={geo.busy} geoMsg={geo.msg} initialRegion={locRegion}>
               {AREAS.some((a) => a.city === f.city) && (
                 <section className="cs-sec">
