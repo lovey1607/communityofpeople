@@ -1,0 +1,48 @@
+/* app/cities/cities.css — the coverage map. Rides on the .cop tokens. */
+.cop .cities { background: var(--paper); padding-bottom: 4rem; }
+.cop .cities-head { background: var(--grad-ink); color: #fff; padding: clamp(2rem, 6vw, 3.4rem) 0 clamp(1.6rem, 4vw, 2.2rem); }
+.cop .cities-kicker { font-size: .66rem; font-weight: 800; letter-spacing: .18em; text-transform: uppercase; color: var(--lime); margin: 0 0 .6rem; }
+.cop .cities-head h1 { font-size: clamp(1.7rem, 5.2vw, 3rem); font-weight: 800; letter-spacing: -.035em; margin: 0; color: #fff; }
+.cop .cities-lead { margin: .7rem 0 0; color: rgba(255,255,255,.72); max-width: 54ch; font-size: .95rem; line-height: 1.6; }
+.cop .cities-jump { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: 1.3rem; }
+.cop .cities-jump a { display: inline-flex; align-items: center; gap: .4rem; padding: .4rem .75rem; border-radius: 999px; background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.16); color: #fff; font-size: .8rem; font-weight: 600; text-decoration: none; transition: background .2s, border-color .2s; }
+.cop .cities-jump a:hover { background: rgba(255,255,255,.18); border-color: var(--accent); }
+.cop .cities-jump .n { font-size: .7rem; color: rgba(255,255,255,.6); font-weight: 500; }
+
+.cop .cities-body { padding-top: 2rem; display: flex; flex-direction: column; gap: 2.4rem; }
+.cop .region { scroll-margin-top: 80px; }
+.cop .region h2 { display: flex; align-items: baseline; gap: .7rem; flex-wrap: wrap; font-size: 1.15rem; font-weight: 800; letter-spacing: -.02em; margin: 0 0 1rem; padding-bottom: .6rem; border-bottom: 1px solid var(--line); }
+.cop .region h2 .meta { font-size: .74rem; font-weight: 600; color: var(--muted); letter-spacing: 0; }
+.cop .countries { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); align-items: start; }
+/* one country in the region: no card column, let the chips use the full width */
+.cop .countries.solo { display: block; }
+.cop .countries.solo .country { padding: 1rem 1.1rem; }
+.cop .country { background: #fff; border: 1px solid var(--line-2); border-radius: 14px; padding: .85rem .95rem; }
+.cop .country h3 { font-size: .78rem; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); margin: 0 0 .55rem; }
+.cop .country ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .32rem; }
+.cop .country a { display: inline-flex; align-items: center; gap: .32rem; padding: .3rem .6rem; border-radius: 999px; background: var(--paper); border: 1px solid transparent; font-size: .82rem; font-weight: 600; color: var(--ink); text-decoration: none; transition: all .18s var(--ease); }
+.cop .country a:hover { border-color: var(--accent); color: var(--accent-ink); transform: translateY(-1px); }
+.cop .country a .n { font-size: .68rem; font-weight: 700; color: var(--muted); }
+.cop .country a:hover .n { color: var(--accent-ink); }
+
+.cop .cities-foot { margin-top: 2.6rem; }
+.cop .cities-foot .wrap { background: var(--black); color: #fff; border-radius: 18px; padding: 1.4rem 1.6rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+.cop .cities-foot p { margin: 0; font-weight: 700; }
+.cop .cities-cta { display: inline-flex; align-items: center; gap: .45rem; padding: .7rem 1.2rem; border-radius: 999px; background: var(--grad); color: #fff; font-weight: 700; font-size: .9rem; text-decoration: none; }
+
+/* ── the hero strip on the marketplace ─────────────────── */
+.cop .cop-cover { display: flex; align-items: center; gap: .55rem; flex-wrap: wrap; margin-top: .85rem; }
+.cop .cop-cover-lead { display: inline-flex; align-items: center; gap: .4rem; font-size: .74rem; font-weight: 700; color: rgba(255,255,255,.78); white-space: nowrap; }
+.cop .cop-cover-rows { display: flex; align-items: center; gap: .35rem; flex-wrap: wrap; }
+.cop .cop-cover-pill { display: inline-flex; align-items: center; gap: .35rem; padding: .3rem .65rem; border-radius: 999px; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.16); color: rgba(255,255,255,.9); font-size: .76rem; font-weight: 600; cursor: pointer; transition: all .18s var(--ease); }
+.cop .cop-cover-pill:hover { background: rgba(255,255,255,.16); border-color: var(--accent); }
+.cop .cop-cover-pill.on { background: var(--grad); border-color: transparent; color: #fff; }
+.cop .cop-cover-pill .n { font-size: .68rem; opacity: .72; font-weight: 700; }
+.cop .cop-cover-all { display: inline-flex; align-items: center; gap: .3rem; padding: .3rem .5rem; font-size: .76rem; font-weight: 700; color: var(--lime); text-decoration: none; }
+.cop .cop-cover-all:hover { text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 560px) {
+  .cop .cop-cover { gap: .4rem; }
+  .cop .cop-cover-rows { overflow-x: auto; flex-wrap: nowrap; scrollbar-width: none; padding-bottom: 2px; }
+  .cop .cop-cover-rows::-webkit-scrollbar { display: none; }
+  .cop .cop-cover-pill, .cop .cop-cover-all { flex: none; }
+}

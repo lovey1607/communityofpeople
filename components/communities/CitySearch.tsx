@@ -30,13 +30,15 @@ function Hi({ text, q }: { text: string; q: string }) {
   return <>{text.slice(0, i)}<mark>{text.slice(i, i + q.length)}</mark>{text.slice(i + q.length)}</>;
 }
 
-export function CitySearch({ current, counts, onPick, onLocate, geoBusy, geoMsg, children }: {
+export function CitySearch({ current, counts, onPick, onLocate, geoBusy, geoMsg, initialRegion, children }: {
   current: string; counts: Map<string, number>; onPick: (city: string) => void;
-  onLocate: () => void; geoBusy: boolean; geoMsg: string | null; children?: React.ReactNode;
+  onLocate: () => void; geoBusy: boolean; geoMsg: string | null;
+  /** Opened from a region pill in the hero: start the browser on that region. */
+  initialRegion?: string | null; children?: React.ReactNode;
 }) {
   const [q, setQ] = useState('');
   const [hi, setHi] = useState(0);
-  const [region, setRegion] = useState(() => regionOf(current));
+  const [region, setRegion] = useState(() => initialRegion ?? regionOf(current));
   const [recent, setRecent] = useState<string[]>([]);
   const input = useRef<HTMLInputElement>(null);
   useEffect(() => { setRecent(readRecent().filter((c) => (counts.get(c) ?? 0) > 0)); }, [counts]);

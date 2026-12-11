@@ -27,6 +27,7 @@ import { CursorBuddy, burst } from './CursorBuddy';
 import { CAT_EMOJI } from './emoji';
 import { PlatformDock } from './PlatformDock';
 import { CitySearch } from './CitySearch';
+import { CoverageStrip } from './CoverageStrip';
 
 
 const SAVED_KEY = 'cop:saved';
@@ -181,6 +182,9 @@ export function Marketplace({ initial, lockCity = false, title, all, cityCounts:
     if (lockCity || a.city === f.city) setF((x) => ({ ...x, sort: 'nearest' })); else goCity(a.city, { sort: 'nearest' });
     setLocOpen(false);
   };
+  const [locRegion, setLocRegion] = useState<string | null>(null);
+  const openRegion = (region: string) => { setLocRegion(region); setLocOpen(true); };
+
   const pickCity = (city: string) => {
     setLocOpen(false);
     const c = CITY_CENTRES[city];
@@ -298,8 +302,8 @@ export function Marketplace({ initial, lockCity = false, title, all, cityCounts:
                   else update({ q: f.q === q ? '' : q });
                 }}>{q}</button>
               ))}
-              <span className="sub">{totals.listings} communities · {cityCount} cities</span>
             </div>
+            <CoverageStrip counts={cityCounts} current={f.city} onPickRegion={openRegion} />
             <PlatformDock counts={platformCount} value={f.join} onPick={(p) => update({ join: p })} />
             {geo.msg && <p className="cop-note" style={{ marginTop: '.5rem', color: 'rgba(255,255,255,.7)' }} role="status">{geo.msg}</p>}
           </div>
@@ -439,7 +443,7 @@ export function Marketplace({ initial, lockCity = false, title, all, cityCounts:
       <AnimatePresence>
         {locOpen && (
           <Overlay onClose={() => setLocOpen(false)} title="Choose your city" reduce={!!reduce} center>
-            <CitySearch current={f.city} counts={cityCounts} onPick={pickCity} onLocate={() => locate(false)} geoBusy={geo.busy} geoMsg={geo.msg}>
+            <CitySearch current={f.city} counts={cityCounts} onPick={pickCity} onLocate={() => locate(false)} geoBusy={geo.busy} geoMsg={geo.msg} initialRegion={locRegion}>
               {AREAS.some((a) => a.city === f.city) && (
                 <section className="cs-sec">
                   <h4>Areas in {f.city}</h4>

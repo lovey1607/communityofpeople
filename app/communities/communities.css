@@ -1052,3 +1052,20 @@ h1 .cop-verified.with-label { vertical-align: 6px; margin-left: .2rem; }
 .nearby-bar .sw { display: inline-flex; align-items: center; gap: .35rem; font-size: .84rem; font-weight: 600; white-space: nowrap; }
 .dir-card .facts .near { color: var(--accent-ink); font-weight: 700; }
 @media (max-width: 560px) { .nearby-bar .txt { flex-basis: calc(100% - 44px); } .nearby-bar select { flex: 1; max-width: none; } }
+
+
+/* ── coverage strip (see also app/cities/cities.css) ───── */
+.cop .cop-cover { display: flex; align-items: center; gap: .55rem; flex-wrap: wrap; margin-top: .85rem; }
+.cop .cop-cover-lead { display: inline-flex; align-items: center; gap: .4rem; font-size: .74rem; font-weight: 700; color: rgba(255,255,255,.78); white-space: nowrap; }
+.cop .cop-cover-rows { display: flex; align-items: center; gap: .35rem; flex-wrap: wrap; }
+.cop .cop-cover-pill { display: inline-flex; align-items: center; gap: .35rem; padding: .3rem .65rem; border-radius: 999px; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.16); color: rgba(255,255,255,.9); font-size: .76rem; font-weight: 600; cursor: pointer; transition: all .18s var(--ease); }
+.cop .cop-cover-pill:hover { background: rgba(255,255,255,.16); border-color: var(--accent); }
+.cop .cop-cover-pill.on { background: var(--grad); border-color: transparent; color: #fff; }
+.cop .cop-cover-pill .n { font-size: .68rem; opacity: .72; font-weight: 700; }
+.cop .cop-cover-all { display: inline-flex; align-items: center; gap: .3rem; padding: .3rem .5rem; font-size: .76rem; font-weight: 700; color: var(--lime); text-decoration: none; }
+.cop .cop-cover-all:hover { text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 560px) {
+  .cop .cop-cover-rows { overflow-x: auto; flex-wrap: nowrap; scrollbar-width: none; padding-bottom: 2px; }
+  .cop .cop-cover-rows::-webkit-scrollbar { display: none; }
+  .cop .cop-cover-pill, .cop .cop-cover-all { flex: none; }
+}
