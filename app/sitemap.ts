@@ -44,6 +44,23 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     });
 
+    // Editorial entry points. These apply their own filters and set noindex
+    // when thin, so the sitemap has to apply the same test — submitting a URL
+    // that then says noindex is an error in Search Console, not a nuance.
+    const weekend = inCity.filter((c) => c.meets?.summary && /\b(sat|sun|weekend)/i.test(c.meets.summary));
+    const newcomer = inCity.filter(
+      (c) => c.audience?.level === 'beginner' || c.tags?.includes('beginner-friendly') || c.meets?.cadence === 'weekly',
+    );
+    for (const [leaf, rows] of [['this-weekend', weekend], ['new-in-town', newcomer]] as const) {
+      if (rows.length < MIN_PER_CITY_CATEGORY) continue;
+      out.push({
+        url: `${SITE_URL}/communities/${slugForCity(city)}/${leaf}`,
+        lastModified: newest(rows),
+        changeFrequency: 'weekly',
+        priority: 0.8,
+      });
+    }
+
     // city × category, only where there is enough to be worth a page
     const byCat = new Map<string, typeof live>();
     for (const c of inCity) {

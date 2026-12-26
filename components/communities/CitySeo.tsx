@@ -61,6 +61,12 @@ export function CitySeo({
           })}
         </ul>
 
+        <h3>Start here</h3>
+        <ul className="cop-seo-cats">
+          <li><Link href={`/communities/${f.slug}/this-weekend`}>Things to do this weekend in {f.label}</Link></li>
+          <li><Link href={`/communities/${f.slug}/new-in-town`}>New in {f.label}?</Link></li>
+        </ul>
+
         <h3>Questions people ask about {f.label}</h3>
         <dl className="cop-seo-faq">
           {faqs.map((q) => (
