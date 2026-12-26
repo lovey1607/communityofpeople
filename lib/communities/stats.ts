@@ -7,7 +7,7 @@ import { CITY_COUNTRY, countByCity } from '@/lib/communities';
 /** A city counts as covered only once it is a real browsable destination. */
 function destinations(): Map<string, number> {
   const out = new Map<string, number>();
-  for (const [city, n] of Object.entries(countByCity(COMMUNITIES))) {
+  for (const [city, n] of Object.entries(countByCity(COMMUNITIES.filter((c) => c.status === 'approved')))) {
     if (n > 0 && city !== 'Online') out.set(city, n);
   }
   return out;

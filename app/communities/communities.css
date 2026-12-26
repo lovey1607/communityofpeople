@@ -1087,3 +1087,34 @@ h1 .cop-verified.with-label { vertical-align: 6px; margin-left: .2rem; }
 .cop-citysearch .cs-row small { font-size: .72rem; }
 .cop-citysearch .cs-row .ct { font-size: .7rem; }
 .cop-cmdk > header h2, .cop-sheet > header h2 { font-size: 1.02rem; }
+
+/* ── crawlable city / category copy ─────────────────────────────────────────
+   Sits under the marketplace. Reads as a footer article, not a second hero:
+   the filters above are what most people came for.                          */
+.cop-seo { border-top: 1px solid var(--line); background: var(--paper); padding: 56px 0 64px; }
+.cop-seo .wrap { max-width: 860px; }
+.cop-seo h2 { font-size: 26px; line-height: 1.2; letter-spacing: -.01em; margin: 0 0 14px; }
+.cop-seo h3 { font-size: 16px; letter-spacing: -.005em; margin: 32px 0 10px; }
+.cop-seo-intro { font-size: 15.5px; line-height: 1.65; color: var(--ink-2); margin: 0; max-width: 68ch; }
+.cop-seo-tips { margin: 0; padding-left: 20px; display: grid; gap: 8px; }
+.cop-seo-tips li { font-size: 14.5px; line-height: 1.6; color: var(--ink-2); max-width: 66ch; }
+
+.cop-seo-cats, .cop-seo-cities { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.cop-seo-cats li, .cop-seo-cities li { font-size: 13.5px; }
+.cop-seo-cats a, .cop-seo-cities a, .cop-seo-cats span, .cop-seo-cities span {
+  display: inline-block; padding: 6px 12px; border: 1px solid var(--line);
+  border-radius: 999px; text-decoration: none; color: var(--ink-2); background: #fff;
+}
+.cop-seo-cats a:hover, .cop-seo-cities a:hover { border-color: var(--accent); color: var(--accent-ink); }
+.cop-seo-cats span, .cop-seo-cities span { color: var(--muted); border-style: dashed; }
+
+.cop-seo-faq { margin: 0; display: grid; gap: 18px; }
+.cop-seo-faq dt { font-weight: 650; font-size: 14.5px; margin: 0 0 5px; }
+.cop-seo-faq dd { margin: 0; font-size: 14.5px; line-height: 1.6; color: var(--ink-2); max-width: 68ch; }
+.cop-seo-foot { margin: 34px 0 0; font-size: 13.5px; color: var(--muted); }
+.cop-seo-foot a { color: var(--accent-ink); }
+
+@media (max-width: 640px) {
+  .cop-seo { padding: 40px 0 48px; }
+  .cop-seo h2 { font-size: 22px; }
+}

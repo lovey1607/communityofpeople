@@ -97,7 +97,7 @@ export function DetailView({ c, all }: { c: Community; all: Community[] }) {
             )}
             <div className="cop-src">
               Source: <a href={c.source.url} target="_blank" rel="noopener noreferrer">{new URL(c.source.url).hostname.replace('www.', '')}</a> · checked {fmtDate(c.source.verifiedOn)}.
-              Run this community? <a href={`mailto:contact@communityofpeople.com?subject=${encodeURIComponent(`Claim listing: ${c.name}`)}`}>Claim or correct this listing</a>.
+              Run this community? <a href={`mailto:hicommunityofpeople@gmail.com?subject=${encodeURIComponent(`Claim listing: ${c.name}`)}`}>Claim or correct this listing</a>.
             </div>
           </aside>
         </div>

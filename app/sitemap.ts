@@ -35,6 +35,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   for (const city of cities) {
     const inCity = live.filter((c) => c.city === city);
+    // A city page we mark noindex must not be advertised here either.
+    if (inCity.length < MIN_PER_CITY_CATEGORY) continue;
     out.push({
       url: `${SITE_URL}/communities/${slugForCity(city)}`,
       lastModified: newest(inCity.length ? inCity : live),

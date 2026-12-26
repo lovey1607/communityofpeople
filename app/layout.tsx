@@ -5,6 +5,7 @@
 // ============================================================
 
 import type { Metadata } from 'next';
+import { SITE_URL } from '@/lib/communities/site';
 import { coverage } from '@/lib/communities/stats';
 import './globals.css';
 import { ThemeProvider } from '@/components/ThemeProvider';
@@ -50,6 +51,37 @@ export default function RootLayout({
         />
       </head>
       <body>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify([
+              {
+                '@context': 'https://schema.org',
+                '@type': 'Organization',
+                name: 'Community of People',
+                url: SITE_URL,
+                email: 'hicommunityofpeople@gmail.com',
+                description:
+                  'A directory of real-world communities — run clubs, book clubs, sports groups, language exchanges — with a direct link to join each one.',
+                areaServed: 'Worldwide',
+              },
+              {
+                '@context': 'https://schema.org',
+                '@type': 'WebSite',
+                name: 'Community of People',
+                url: SITE_URL,
+                potentialAction: {
+                  '@type': 'SearchAction',
+                  target: {
+                    '@type': 'EntryPoint',
+                    urlTemplate: `${SITE_URL}/communities?q={search_term_string}`,
+                  },
+                  'query-input': 'required name=search_term_string',
+                },
+              },
+            ]).replace(/</g, '\\u003c'),
+          }}
+        />
         <ThemeProvider>
           <SessionProvider />
           {children}
