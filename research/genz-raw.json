@@ -1,0 +1,1460 @@
+[
+ {
+  "name": "Daily Dinkers",
+  "city": "Bengaluru",
+  "cat": "sports",
+  "tags": [
+   "pickleball"
+  ],
+  "blurb": "Two pickleball games every day; join by messaging the organisers on Instagram.",
+  "channel": "instagram",
+  "handle": "bangitsports",
+  "source": "https://www.deccanherald.com/india/karnataka/bengaluru/pickleball-picks-up-in-b-luru-3152259",
+  "note": "300 members; DH says write to @sprentzo and @bangitsports"
+ },
+ {
+  "name": "Centre Court BLR",
+  "city": "Bengaluru",
+  "cat": "sports",
+  "tags": [
+   "pickleball",
+   "league"
+  ],
+  "blurb": "Weekend pickleball sessions and a city league.",
+  "channel": "instagram",
+  "handle": "centrecourtblr",
+  "source": "https://www.theweek.in/wire-updates/business/2026/05/14/bengaluru%E2%80%99s-pickleball-weekends-keep-growing-as-centre-court-blr-draws-packed-crowds.html"
+ },
+ {
+  "name": "Noida Board Gaming",
+  "city": "Noida",
+  "cat": "games",
+  "tags": [
+   "board games",
+   "strategy"
+  ],
+  "blurb": "Weekly modern strategy and euro board game meets at Cafe Nifraam.",
+  "channel": "whatsapp",
+  "url": "https://chat.whatsapp.com/FAbtRXIOnw22s6ilPAVgSK",
+  "source": "https://boardgamegeek.com/guild/view/4561"
+ },
+ {
+  "name": "The Social Table Delhi",
+  "city": "Delhi",
+  "cat": "games",
+  "tags": [
+   "board games",
+   "beginner-friendly"
+  ],
+  "blurb": "Relaxed board game afternoons; rules explained, no experience needed.",
+  "channel": "meetup",
+  "url": "https://www.meetup.com/the-social-table-delhi/",
+  "handle": "thesocialtabledelhi",
+  "source": "https://www.meetup.com/the-social-table-delhi/"
+ },
+ {
+  "name": "Board Gaming Delhi NCR",
+  "city": "Delhi",
+  "cat": "games",
+  "tags": [
+   "board games",
+   "pubs"
+  ],
+  "blurb": "Weekend board game sessions across Malviya Nagar, Saket and Gurugram taprooms.",
+  "channel": "instagram",
+  "handle": "boardgamingdelhincr",
+  "source": "https://so.city/delhi/article/game-nights-just-got-cooler-join-delhi-ncrs-board-gaming-squad-a-friendly-game-battle"
+ },
+ {
+  "name": "Board Gamers of Delhi",
+  "city": "Delhi",
+  "cat": "games",
+  "tags": [
+   "board games"
+  ],
+  "blurb": "Weekend board and card gaming at Whiz Cafe, South Delhi.",
+  "channel": "web",
+  "url": "https://boardgamegeek.com/guild/view/3389",
+  "source": "https://boardgamegeek.com/guild/view/3389"
+ },
+ {
+  "name": "Pune Strategy Board Games",
+  "city": "Pune",
+  "cat": "games",
+  "tags": [
+   "board games",
+   "strategy"
+  ],
+  "blurb": "Weekly strategy board game meetups; one of Pune's longest-running game groups.",
+  "channel": "meetup",
+  "url": "https://www.meetup.com/pune-strategy-board-games",
+  "source": "https://www.meetup.com/pune-strategy-board-games"
+ },
+ {
+  "name": "Mumbai Board Gamers",
+  "city": "Mumbai",
+  "cat": "games",
+  "tags": [
+   "board games"
+  ],
+  "blurb": "The group that seeded much of India's modern board gaming scene.",
+  "channel": "meetup",
+  "url": "https://www.meetup.com/MumbaiBoardGamers/",
+  "source": "https://www.meetup.com/pune-strategy-board-games"
+ },
+ {
+  "name": "Victory Point Board Games",
+  "city": "Bengaluru",
+  "cat": "games",
+  "tags": [
+   "board games",
+   "strategy"
+  ],
+  "blurb": "Four board game meetups a week across the city, running eight years.",
+  "channel": "instagram",
+  "handle": "vipo_boardgames",
+  "source": "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fbengaluru%2Fno-child-s-play-board-game-meetups-thriving-in-city-3559781"
+ },
+ {
+  "name": "Roll the Dice",
+  "city": "Bengaluru",
+  "cat": "games",
+  "tags": [
+   "board games"
+  ],
+  "blurb": "Board game meetups around the city.",
+  "channel": "instagram",
+  "handle": "rollthedice_in",
+  "source": "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fbengaluru%2Fno-child-s-play-board-game-meetups-thriving-in-city-3559781"
+ },
+ {
+  "name": "Live The Game",
+  "city": "Bengaluru",
+  "cat": "games",
+  "tags": [
+   "board games"
+  ],
+  "blurb": "Board game nights open to walk-ins.",
+  "channel": "instagram",
+  "handle": "livethegame_playitall",
+  "source": "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fbengaluru%2Fno-child-s-play-board-game-meetups-thriving-in-city-3559781"
+ },
+ {
+  "name": "Board 4 Bored",
+  "city": "Bengaluru",
+  "cat": "games",
+  "tags": [
+   "board games"
+  ],
+  "blurb": "Board gaming sessions for new and regular players.",
+  "channel": "instagram",
+  "handle": "board4bored",
+  "source": "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fbengaluru%2Fno-child-s-play-board-game-meetups-thriving-in-city-3559781"
+ },
+ {
+  "name": "AI Bangalore Community (TFUG BLR)",
+  "city": "Bengaluru",
+  "cat": "tech",
+  "tags": [
+   "AI",
+   "GenAI",
+   "machine learning"
+  ],
+  "blurb": "3,500+ AI developers and researchers; public Telegram plus regular meetups.",
+  "channel": "telegram",
+  "url": "https://t.me/tfblr",
+  "source": "https://meetup.com/tfugblr/"
+ },
+ {
+  "name": "The Generative Beings",
+  "city": "Bengaluru",
+  "cat": "tech",
+  "tags": [
+   "AI",
+   "founders",
+   "GenAI"
+  ],
+  "blurb": "Asia-wide GenAI founders and builders community, 4,000+ on Telegram, meetups in Indian cities.",
+  "channel": "telegram",
+  "url": "https://t.me/tgbcommunity",
+  "source": "https://lu.ma/65ldhin8"
+ },
+ {
+  "name": "Bangalore AI Tech Talks",
+  "city": "Bengaluru",
+  "cat": "tech",
+  "tags": [
+   "AI",
+   "LLM",
+   "workshops"
+  ],
+  "blurb": "Deep-dive AI talks, code labs and hackathons; one of the largest AI dev groups in the city.",
+  "channel": "meetup",
+  "url": "https://www.meetup.com/bangalore-ai-tech-talks",
+  "source": "https://www.meetup.com/bangalore-ai-tech-talks"
+ },
+ {
+  "name": "Bengaluru GenAI & LLM Builders",
+  "city": "Bengaluru",
+  "cat": "tech",
+  "tags": [
+   "AI",
+   "LLM",
+   "beginner-friendly"
+  ],
+  "blurb": "Linux Foundation community going past the hype into LLM fundamentals.",
+  "channel": "meetup",
+  "url": "https://www.meetup.com/blr-genai-builders",
+  "source": "https://www.meetup.com/blr-genai-builders"
+ },
+ {
+  "name": "Bangalore Generative AI Meetup",
+  "city": "Bengaluru",
+  "cat": "tech",
+  "tags": [
+   "AI",
+   "agents"
+  ],
+  "blurb": "Nonprofit technical community for developers working with generative AI and agents.",
+  "channel": "meetup",
+  "url": "https://www.meetup.com/genai-bangalore",
+  "source": "https://www.meetup.com/genai-bangalore"
+ },
+ {
+  "name": "AI Agents, Prompt Engineering & LLM: Hackers & Builders",
+  "city": "Bengaluru",
+  "cat": "tech",
+  "tags": [
+   "AI",
+   "agents",
+   "prompt engineering"
+  ],
+  "blurb": "For people building AI agents, from first prompt to production.",
+  "channel": "meetup",
+  "url": "https://meetup.com/ai-agents-prompt-engineering-llm-hackers-builders",
+  "source": "https://meetup.com/ai-agents-prompt-engineering-llm-hackers-builders"
+ },
+ {
+  "name": "DevOps + AI Bangalore",
+  "city": "Bengaluru",
+  "cat": "tech",
+  "tags": [
+   "devops",
+   "AI",
+   "infrastructure"
+  ],
+  "blurb": "Practitioner community for SREs and platform engineers on how AI is changing infrastructure.",
+  "channel": "meetup",
+  "url": "https://www.meetup.com/devops-bangalore/",
+  "source": "https://www.meetup.com/devops-bangalore/"
+ },
+ {
+  "name": "Mumbai AI Developers Group",
+  "city": "Mumbai",
+  "cat": "tech",
+  "tags": [
+   "AI",
+   "LLM",
+   "data science"
+  ],
+  "blurb": "Community-run meetups on GenAI, LLMs, agentic workflows and ML.",
+  "channel": "meetup",
+  "url": "https://www.meetup.com/mumbai-ai-genai-llms-developer-group/",
+  "source": "https://www.meetup.com/mumbai-ai-genai-llms-developer-group/"
+ },
+ {
+  "name": "BongCloud Chess Club",
+  "city": "Bengaluru",
+  "cat": "games",
+  "tags": [
+   "chess",
+   "over-the-board"
+  ],
+  "blurb": "Chess community promoting over-the-board play, with a Bangalore WhatsApp group.",
+  "channel": "whatsapp",
+  "url": "https://chat.whatsapp.com/EdJFetlgGnEGiqCMMOd321",
+  "source": "https://lichess.org/team/bongcloud-chess-club"
+ },
+ {
+  "name": "CheckMate Chess Club",
+  "city": "Gurgaon",
+  "cat": "games",
+  "tags": [
+   "chess",
+   "tournaments"
+  ],
+  "blurb": "Delhi NCR chess meetups, tournaments and simuls, based in Gurugram.",
+  "channel": "instagram",
+  "handle": "checkmatechess.in",
+  "source": "https://www.chess.com/club/checkmate-chess-club-11"
+ },
+ {
+  "name": "Pune Chess Hangouts",
+  "city": "Pune",
+  "cat": "games",
+  "tags": [
+   "chess",
+   "beginner-friendly",
+   "over-the-board"
+  ],
+  "blurb": "Free weekend chess across Pune cafes and Arai Hill; 1,000+ members, no fees, just turn up.",
+  "channel": "whatsapp",
+  "handle": "PuneChessHangouts",
+  "source": "https://www.chess.com/club/punechesshangouts",
+  "url": "https://chat.whatsapp.com/DlAoDCB46aoEC49gNytWUA"
+ },
+ {
+  "name": "Ambit Chess Club",
+  "city": "Mumbai",
+  "cat": "games",
+  "tags": [
+   "chess",
+   "tournaments"
+  ],
+  "blurb": "Chess club running out of a Lower Parel office cafeteria; serious tournaments, friendly room.",
+  "channel": "web",
+  "url": "https://chessbase.in/news/journey-of-ambit-chess-club-as-it-completes-one-year",
+  "source": "https://chessbase.in/news/journey-of-ambit-chess-club-as-it-completes-one-year"
+ },
+ {
+  "name": "All India Chess Circle",
+  "city": "Pune",
+  "cat": "games",
+  "tags": [
+   "chess"
+  ],
+  "blurb": "Started as Pune Chess Circle, merged with Chandigarh Chess Circle.",
+  "channel": "web",
+  "url": "https://www.chess.com/club/all-india-chess-circle",
+  "source": "https://www.chess.com/fa/club/all-india-chess-circle"
+ },
+ {
+  "name": "Beach Warriors",
+  "city": "Mumbai",
+  "cat": "cause",
+  "tags": [
+   "beach cleanup",
+   "weekly"
+  ],
+  "blurb": "Saturday cleanups across four Mumbai beaches — Dadar, Prabhadevi, Juhu Koliwada and Juhu Silver.",
+  "channel": "instagram",
+  "handle": "chinukwatraofficial",
+  "source": "https://thebetterindia.com/changemakers/chinu-kwatra-beach-warriors-mumbai-beach-cleanups-plastic-recycling-movement-the-better-india-civic-sense-revolution-12545505"
+ },
+ {
+  "name": "Clean-Up Versova Beach",
+  "city": "Mumbai",
+  "cat": "cause",
+  "tags": [
+   "beach cleanup",
+   "weekend"
+  ],
+  "blurb": "Resident volunteers cleaning Versova rock beach every Saturday and Sunday.",
+  "channel": "web",
+  "url": "https://lbb.in/mumbai/beach-clean-groups-mumbai",
+  "source": "https://lbb.in/mumbai/beach-clean-groups-mumbai"
+ },
+ {
+  "name": "Environmentalist Foundation of India (EFI)",
+  "city": "Chennai",
+  "cat": "cause",
+  "tags": [
+   "lake restoration",
+   "weekend",
+   "volunteering"
+  ],
+  "blurb": "Weekend waterbody restoration and cleanups; chapters across Chennai, Bengaluru, Coimbatore and more.",
+  "channel": "web",
+  "url": "https://indiaenvironment.org",
+  "source": "https://www.thequint.com/good-news/efi-ngo-organises-weekend-volunteering-activity-conserve-water-bodies-prevent-garbage-dumping"
+ },
+ {
+  "name": "ConnectFor",
+  "city": "Mumbai",
+  "cat": "cause",
+  "tags": [
+   "volunteering",
+   "matching"
+  ],
+  "blurb": "Matches volunteers to one-day drives and ongoing NGO work in Mumbai and Bengaluru.",
+  "channel": "web",
+  "url": "https://www.connectfor.org",
+  "source": "https://www.idealist.org/en/volunteer-opportunity/8f9027b718974c33a9239d76e17572a5-beach-cleanup-carter-road-8th-june-connectfor-mumbai"
+ },
+ {
+  "name": "HTC — Hyderabad Trekking Club",
+  "city": "Hyderabad",
+  "cat": "outdoors",
+  "tags": [
+   "trekking",
+   "adventure"
+  ],
+  "blurb": "Telangana and Andhra treks; one of India's largest trekking groups at 46,000+ members.",
+  "channel": "meetup",
+  "url": "https://www.meetup.com/thehtc/",
+  "handle": "thehtc.in",
+  "source": "https://meetup.com/topics/trekking",
+  "paid": true
+ },
+ {
+  "name": "Great Hyderabad Adventure Club (GHAC)",
+  "city": "Hyderabad",
+  "cat": "outdoors",
+  "tags": [
+   "trekking",
+   "adventure"
+  ],
+  "blurb": "34,000+ adventurers running treks and outdoor trips around Hyderabad.",
+  "channel": "meetup",
+  "url": "https://www.meetup.com/great-hyderabad-adventure-club/",
+  "source": "https://meetup.com/topics/trekking"
+ },
+ {
+  "name": "Muddie Trails — Bangalore Treks & Trips",
+  "city": "Bengaluru",
+  "cat": "outdoors",
+  "tags": [
+   "trekking",
+   "weekend trips"
+  ],
+  "blurb": "Offbeat weekend treks and trips out of Bangalore, 21,000+ members.",
+  "channel": "meetup",
+  "url": "https://www.meetup.com/bangalore-travel-trekking-club",
+  "source": "https://www.meetup.com/bangalore-travel-trekking-club",
+  "paid": true
+ },
+ {
+  "name": "Muddie Trails Pune",
+  "city": "Pune",
+  "cat": "outdoors",
+  "tags": [
+   "trekking",
+   "weekend trips"
+  ],
+  "blurb": "Group treks and offbeat trips out of Pune — Lohagad, Visapur, Harishchandragad, Kalsubai.",
+  "channel": "meetup",
+  "url": "https://meetup.com/pune_travel_club",
+  "source": "https://meetup.com/pune_travel_club",
+  "paid": true
+ },
+ {
+  "name": "Pune Weekend Events",
+  "city": "Pune",
+  "cat": "outdoors",
+  "tags": [
+   "trekking",
+   "camping",
+   "climbing"
+  ],
+  "blurb": "Hiking, rock climbing, camping and kayaking for all skill levels, 20,000+ members.",
+  "channel": "meetup",
+  "url": "https://www.meetup.com/pune-weekend-events",
+  "source": "https://www.meetup.com/pune-weekend-events"
+ },
+ {
+  "name": "Plan The Unplanned Bangalore",
+  "city": "Bengaluru",
+  "cat": "outdoors",
+  "tags": [
+   "travel",
+   "treks"
+  ],
+  "blurb": "20,000+ travellers doing weekend treks and trips from Bangalore.",
+  "channel": "meetup",
+  "url": "https://www.meetup.com/travel-trip-tourist/",
+  "source": "https://meetup.com/topics/trekking",
+  "paid": true
+ },
+ {
+  "name": "Ramblers India",
+  "city": "Mumbai",
+  "cat": "outdoors",
+  "tags": [
+   "trekking",
+   "weekend"
+  ],
+  "blurb": "Weekend treks and outdoor trips with a WhatsApp group for each departure.",
+  "channel": "instagram",
+  "handle": "ramblersindia",
+  "source": "https://www.meetup.com/rambler",
+  "paid": true
+ },
+ {
+  "name": "Durg Naad",
+  "city": "Pune",
+  "cat": "outdoors",
+  "tags": [
+   "trekking",
+   "forts",
+   "sahyadri"
+  ],
+  "blurb": "Sahyadri fort treks out of Pune, with a large following on Instagram.",
+  "channel": "instagram",
+  "handle": "durg_naad",
+  "source": "https://www.tripoto.com/community/hey-i-m-sachin-i-m-from-pune-is-there-any-group-for-adventure-treak-near-pune"
+ },
+ {
+  "name": "Unheard Diaries",
+  "city": "Delhi",
+  "cat": "creative",
+  "tags": [
+   "poetry",
+   "open mic",
+   "storytelling"
+  ],
+  "blurb": "Sunday poetry, storytelling and spoken word open mic.",
+  "channel": "web",
+  "url": "https://insider.in/unheard-diaries-poetry-storytelling-open-mic-event-jan12-2025/event",
+  "source": "https://insider.in/unheard-diaries-poetry-storytelling-open-mic-event-jan12-2025/event",
+  "paid": true
+ },
+ {
+  "name": "The Digital Shayar",
+  "city": "Delhi",
+  "cat": "creative",
+  "tags": [
+   "poetry",
+   "open mic",
+   "shayari"
+  ],
+  "blurb": "Poetry open mic for shayars and spoken word performers.",
+  "channel": "web",
+  "url": "https://insider.in/poetry-open-mic-in-delhi-the-digital-shayar-dec1-2024/event",
+  "source": "https://insider.in/poetry-open-mic-in-delhi-the-digital-shayar-dec1-2024/event",
+  "paid": true
+ },
+ {
+  "name": "Airplane Poetry Movement",
+  "city": "Pune",
+  "cat": "creative",
+  "tags": [
+   "poetry",
+   "spoken word",
+   "workshops"
+  ],
+  "blurb": "One of India's earliest spoken word platforms; workshops and a performer community.",
+  "channel": "instagram",
+  "handle": "airplanepoetrymovement",
+  "source": "https://www.thenewsminute.com/amp/story/features/reclaiming-poetry-young-indian-slam-poets-spoken-words-growing-popularity-50543"
+ },
+ {
+  "name": "Kommune",
+  "city": "Mumbai",
+  "cat": "creative",
+  "tags": [
+   "spoken word",
+   "storytelling",
+   "performance"
+  ],
+  "blurb": "Performance arts collective that helped build Mumbai's spoken word scene.",
+  "channel": "instagram",
+  "handle": "kommuneity",
+  "source": "https://livewire.thewire.in/?p=10483"
+ },
+ {
+  "name": "UnErase Poetry",
+  "city": "Mumbai",
+  "cat": "creative",
+  "tags": [
+   "poetry",
+   "spoken word"
+  ],
+  "blurb": "Spoken word platform nurturing Mumbai's poetry community.",
+  "channel": "instagram",
+  "handle": "unerasepoetry",
+  "source": "https://livewire.thewire.in/?p=10483"
+ },
+ {
+  "name": "Tape A Tale",
+  "city": "Delhi",
+  "cat": "creative",
+  "tags": [
+   "storytelling",
+   "spoken word",
+   "open mic"
+  ],
+  "blurb": "Storytelling and spoken word community that grew from small events to national tours.",
+  "channel": "instagram",
+  "handle": "tapeatale",
+  "source": "https://openthemagazine.com/art-culture/sing-it-easy"
+ },
+ {
+  "name": "Walk 'n' Click",
+  "city": "Bengaluru",
+  "cat": "creative",
+  "tags": [
+   "photography",
+   "photowalk",
+   "free"
+  ],
+  "blurb": "Free photowalks on the first Sunday of every month, running since 2012.",
+  "channel": "meetup",
+  "url": "https://www.meetup.com/walknclick/",
+  "source": "https://www.meetup.com/walknclick/"
+ },
+ {
+  "name": "Photowalks Hyderabad",
+  "city": "Hyderabad",
+  "cat": "creative",
+  "tags": [
+   "photography",
+   "photowalk",
+   "street"
+  ],
+  "blurb": "Street, landscape and low-light photowalks around the city.",
+  "channel": "meetup",
+  "url": "https://meetup.com/photowalkshyderabad",
+  "source": "https://meetup.com/photowalkshyderabad",
+  "paid": true
+ },
+ {
+  "name": "MumbaiOgraphy",
+  "city": "Mumbai",
+  "cat": "creative",
+  "tags": [
+   "photography",
+   "mentorship",
+   "exhibitions"
+  ],
+  "blurb": "12,700-strong photography community running exhibitions, contests and mentoring.",
+  "channel": "instagram",
+  "handle": "mumbaiography",
+  "source": "https://yourstory.com/2026/01/mumbaiography-photography-knowledge-community"
+ },
+ {
+  "name": "Chennai Weekend Clickers",
+  "city": "Chennai",
+  "cat": "creative",
+  "tags": [
+   "photography",
+   "weekend"
+  ],
+  "blurb": "Open photography group shooting around Chennai at weekends.",
+  "channel": "web",
+  "url": "https://www.flickr.com/groups/c-w-c/",
+  "source": "https://www.flickr.com/groups/c-w-c/"
+ },
+ {
+  "name": "Kolkata Weekend Shoots",
+  "city": "Kolkata",
+  "cat": "creative",
+  "tags": [
+   "photography",
+   "street",
+   "weekend"
+  ],
+  "blurb": "Amateur photographers shooting Kolkata's streets every weekend.",
+  "channel": "web",
+  "url": "https://kolkataweekendshoots.com/join-us/",
+  "source": "https://flickr.com/groups/480559@N24/"
+ },
+ {
+  "name": "Weekend Photographers Kolkata",
+  "city": "Kolkata",
+  "cat": "creative",
+  "tags": [
+   "photography",
+   "beginner-friendly"
+  ],
+  "blurb": "Budding photographers learning together on weekend shoots.",
+  "channel": "web",
+  "url": "https://www.flickr.com/groups/wpk/",
+  "source": "https://www.flickr.com/groups/wpk/"
+ },
+ {
+  "name": "Delhi Travel Photography Meetup",
+  "city": "Delhi",
+  "cat": "creative",
+  "tags": [
+   "photography",
+   "travel"
+  ],
+  "blurb": "Travel photographers sharing journeys and shooting together.",
+  "channel": "meetup",
+  "url": "https://www.meetup.com/delhi-travel-photography-meetup",
+  "source": "https://www.meetup.com/delhi-travel-photography-meetup"
+ },
+ {
+  "name": "Jungle Jamboree",
+  "city": "Hyderabad",
+  "cat": "outdoors",
+  "tags": [
+   "wildlife",
+   "photography",
+   "nature"
+  ],
+  "blurb": "Wildlife photography and nature trips, nearly 10,000 members.",
+  "channel": "meetup",
+  "url": "https://www.meetup.com/jamboorians/",
+  "source": "https://www.meetup.com/topics/wildlife-photography/in"
+ },
+ {
+  "name": "Hyderabad Astronomers Meetup",
+  "city": "Hyderabad",
+  "cat": "tech",
+  "tags": [
+   "astronomy",
+   "stargazing"
+  ],
+  "blurb": "Amateur astronomers running stargazing nights around Hyderabad.",
+  "channel": "meetup",
+  "url": "https://www.meetup.com/hyderabad-astronomers-meetup/",
+  "source": "https://meetup.com/topics/photo/in"
+ },
+ {
+  "name": "Pune Bird Photography Group",
+  "city": "Pune",
+  "cat": "outdoors",
+  "tags": [
+   "birding",
+   "photography"
+  ],
+  "blurb": "Birdwatching and bird photography outings around Pune.",
+  "channel": "meetup",
+  "url": "https://www.meetup.com/pune-bird-photography-group/",
+  "source": "https://www.meetup.com/topics/wildlife-photography/in"
+ },
+ {
+  "name": "Film Circle",
+  "city": "Mumbai",
+  "cat": "creative",
+  "tags": [
+   "film",
+   "screenings"
+  ],
+  "blurb": "Film community of 5,000+ in Mumbai.",
+  "channel": "meetup",
+  "url": "https://www.meetup.com/film-circle/",
+  "source": "https://meetup.com/topics/photo/in"
+ },
+ {
+  "name": "Bangalore Cyclists Group",
+  "city": "Bengaluru",
+  "cat": "cycling",
+  "tags": [
+   "cycling",
+   "free",
+   "beginner-friendly"
+  ],
+  "blurb": "Free group rides with a Telegram group and Strava club, 4,000+ members.",
+  "channel": "meetup",
+  "url": "https://www.meetup.com/bangalorecyclistsgroup/",
+  "source": "https://www.meetup.com/bangalorecyclistsgroup/"
+ },
+ {
+  "name": "Mumbai Cycle Collective",
+  "city": "Mumbai",
+  "cat": "cycling",
+  "tags": [
+   "cycling",
+   "social"
+  ],
+  "blurb": "Road and social rides at weekends on varied routes.",
+  "channel": "web",
+  "url": "https://www.cobbledclimbs.com/blogs/articles/indian-cycling-clubs-2026-how-to-find-join",
+  "source": "https://www.cobbledclimbs.com/blogs/articles/indian-cycling-clubs-2026-how-to-find-join"
+ },
+ {
+  "name": "BumsOnTheSaddle",
+  "city": "Bengaluru",
+  "cat": "cycling",
+  "tags": [
+   "cycling",
+   "nandi hills",
+   "events"
+  ],
+  "blurb": "Weekend group rides including the classic Nandi Hills run.",
+  "channel": "instagram",
+  "handle": "bumsonthesaddle",
+  "source": "https://www.cobbledclimbs.com/blogs/articles/indian-cycling-clubs-2026-how-to-find-join"
+ },
+ {
+  "name": "Delhi Cycling Club",
+  "city": "Delhi",
+  "cat": "cycling",
+  "tags": [
+   "cycling",
+   "sunday rides"
+  ],
+  "blurb": "Early Sunday rides starting from Rajpath; one of Delhi's longest-running cycling groups.",
+  "channel": "web",
+  "url": "https://www.cobbledclimbs.com/blogs/articles/indian-cycling-clubs-2026-how-to-find-join",
+  "source": "https://www.business-standard.com/article/beyond-business/ride-the-road-less-taken-113050300906_1.html"
+ },
+ {
+  "name": "Noida Cycling Club",
+  "city": "Noida",
+  "cat": "cycling",
+  "tags": [
+   "cycling",
+   "food rides"
+  ],
+  "blurb": "400-500 riders; rides often end at Lajpat Nagar for chole bhature.",
+  "channel": "web",
+  "url": "https://www.business-standard.com/article/beyond-business/ride-the-road-less-taken-113050300906_1.html",
+  "source": "https://www.business-standard.com/article/beyond-business/ride-the-road-less-taken-113050300906_1.html"
+ },
+ {
+  "name": "Gurgaon Fun Riders",
+  "city": "Gurgaon",
+  "cat": "cycling",
+  "tags": [
+   "cycling",
+   "weekend"
+  ],
+  "blurb": "400-500 member cycling group riding out of Gurugram at weekends.",
+  "channel": "web",
+  "url": "https://www.business-standard.com/article/beyond-business/ride-the-road-less-taken-113050300906_1.html",
+  "source": "https://www.business-standard.com/article/beyond-business/ride-the-road-less-taken-113050300906_1.html"
+ },
+ {
+  "name": "Cyclesutra",
+  "city": "Delhi",
+  "cat": "cycling",
+  "tags": [
+   "cycling",
+   "old delhi",
+   "food rides"
+  ],
+  "blurb": "Morning rides from Akshardham to Lodhi Garden, often ending with jalebis in Old Delhi.",
+  "channel": "web",
+  "url": "https://www.business-standard.com/article/beyond-business/ride-the-road-less-taken-113050300906_1.html",
+  "source": "https://www.business-standard.com/article/beyond-business/ride-the-road-less-taken-113050300906_1.html"
+ },
+ {
+  "name": "East Delhi Riders",
+  "city": "Delhi",
+  "cat": "cycling",
+  "tags": [
+   "cycling",
+   "east delhi"
+  ],
+  "blurb": "Community rides out of East Delhi.",
+  "channel": "web",
+  "url": "https://omobikes.com/pages/india-bicycle-community-rides-calendar",
+  "source": "https://omobikes.com/pages/india-bicycle-community-rides-calendar"
+ },
+ {
+  "name": "Whitefield Cycling Club",
+  "city": "Bengaluru",
+  "cat": "cycling",
+  "tags": [
+   "cycling",
+   "whitefield"
+  ],
+  "blurb": "Whitefield-side cycling group with a long-running Facebook community.",
+  "channel": "web",
+  "url": "https://www.facebook.com/groups/whitefieldcycling/",
+  "source": "https://omobikes.com/pages/india-bicycle-community-rides-calendar"
+ },
+ {
+  "name": "Akola Cyclists",
+  "city": "Akola",
+  "cat": "cycling",
+  "tags": [
+   "cycling"
+  ],
+  "blurb": "Cycling community in Akola, Maharashtra.",
+  "channel": "instagram",
+  "handle": "akolacyclists",
+  "source": "https://omobikes.com/pages/india-bicycle-community-rides-calendar"
+ },
+ {
+  "name": "Hyderabadi Bikers",
+  "city": "Hyderabad",
+  "cat": "social",
+  "tags": [
+   "motorcycling",
+   "sunrise rides"
+  ],
+  "blurb": "Sunday sunrise motorcycle rides out of central Hyderabad, started from one Instagram story.",
+  "channel": "instagram",
+  "handle": "ahmedonwheels",
+  "source": "https://www.siasat.com/hyderabads-new-weekend-trend-is-all-about-community-biker-rides-3496782/amp/"
+ },
+ {
+  "name": "Gurgaon Walkers",
+  "city": "Gurgaon",
+  "cat": "outdoors",
+  "tags": [
+   "walking",
+   "hiking",
+   "cycling"
+  ],
+  "blurb": "Gurugram community for hiking, biking and walking together.",
+  "channel": "instagram",
+  "handle": "5amsocialrunclub",
+  "source": "https://www.timeout.com/delhi/fitness/best-running-cycling-hiking-clubs"
+ },
+ {
+  "name": "Anime India",
+  "city": "Online",
+  "cat": "games",
+  "tags": [
+   "anime",
+   "manga",
+   "discord"
+  ],
+  "blurb": "Nearly 7,000 Indian anime fans with daily events and watch-alongs.",
+  "channel": "discord",
+  "url": "https://discord.com/servers/anime-india-752105258481877073",
+  "source": "https://discord.com/servers/anime-india-752105258481877073"
+ },
+ {
+  "name": "AnimeIndian",
+  "city": "Online",
+  "cat": "games",
+  "tags": [
+   "anime",
+   "manga",
+   "reddit"
+  ],
+  "blurb": "Official Discord hangout of the r/animeindian subreddit.",
+  "channel": "discord",
+  "url": "https://discord.com/servers/animeindian-1253287498671460453",
+  "source": "https://discord.com/servers/animeindian-1253287498671460453"
+ },
+ {
+  "name": "Weebgasm",
+  "city": "Online",
+  "cat": "games",
+  "tags": [
+   "anime",
+   "manga",
+   "movie nights"
+  ],
+  "blurb": "Indian anime and manga server with active voice chats and movie nights.",
+  "channel": "discord",
+  "url": "https://discord.com/servers/weebgasm-981298019288899585",
+  "source": "https://discord.com/servers/weebgasm-981298019288899585"
+ },
+ {
+  "name": "Collectors Hub India",
+  "city": "Online",
+  "cat": "games",
+  "tags": [
+   "anime",
+   "manga",
+   "collecting"
+  ],
+  "blurb": "Indian animanga community for collectors — drops, showcases and giveaways.",
+  "channel": "discord",
+  "url": "https://discord.com/servers/collectors-hub-india-1318964155318800475",
+  "source": "https://discord.com/servers/collectors-hub-india-1318964155318800475"
+ },
+ {
+  "name": "Genshin Impact India",
+  "city": "Online",
+  "cat": "games",
+  "tags": [
+   "gaming",
+   "gacha",
+   "anime"
+  ],
+  "blurb": "Indian Genshin Impact and gacha gaming community.",
+  "channel": "discord",
+  "url": "https://discord.com/servers/genshin-impact-india-756176420354392195",
+  "source": "https://discord.com/servers/genshin-impact-india-756176420354392195"
+ },
+ {
+  "name": "Delhite",
+  "city": "Delhi",
+  "cat": "social",
+  "tags": [
+   "discord",
+   "late night",
+   "movies"
+  ],
+  "blurb": "Delhi-based Discord of 10,000+ with weekly voice chats and community events.",
+  "channel": "discord",
+  "url": "https://discord.com/servers/delhite-indiaasiachillmovieslate-night-vcsconvos-1264265327894593676",
+  "source": "https://discord.com/servers/delhite-indiaasiachillmovieslate-night-vcsconvos-1264265327894593676"
+ },
+ {
+  "name": "Coffee with Founders Bangalore",
+  "city": "Bengaluru",
+  "cat": "startup",
+  "tags": [
+   "founders",
+   "networking"
+  ],
+  "blurb": "In-person founder meetups; part of a network running events in 50+ cities.",
+  "channel": "whatsapp",
+  "url": "https://whatsapp.com/channel/0029Vb2UK0U4SpkC8gKWHV08",
+  "source": "https://www.meetup.com/cwfblr"
+ },
+ {
+  "name": "Founders of India",
+  "city": "Online",
+  "cat": "startup",
+  "tags": [
+   "founders",
+   "hackathons",
+   "discord"
+  ],
+  "blurb": "4,700+ Indian founders with monthly hackathons and founder AMAs.",
+  "channel": "discord",
+  "url": "https://discord.com/servers/founders-of-india-1116328885009793024",
+  "source": "https://discord.com/servers/founders-of-india-1116328885009793024"
+ },
+ {
+  "name": "eChai Ventures",
+  "city": "Ahmedabad",
+  "cat": "startup",
+  "tags": [
+   "founders",
+   "meetups",
+   "tier-2"
+  ],
+  "blurb": "Grassroots startup network running founder meetups across Indian cities.",
+  "channel": "web",
+  "url": "https://echai.ventures",
+  "source": "https://echai.ventures/startingup/mentors-network/which-online-communities-are-actually-worth-joining-as-a-founder"
+ },
+ {
+  "name": "Desi Founder",
+  "city": "Bengaluru",
+  "cat": "startup",
+  "tags": [
+   "founders",
+   "entrepreneurs"
+  ],
+  "blurb": "Community platform for Indian startups and entrepreneurs.",
+  "channel": "web",
+  "url": "https://desifounder.com",
+  "source": "https://peerlist.io/company/desifounder"
+ },
+ {
+  "name": "Crazzy Shuttlers Hyderabad",
+  "city": "Hyderabad",
+  "cat": "sports",
+  "tags": [
+   "badminton",
+   "all levels"
+  ],
+  "blurb": "One of India's largest badminton communities, playing across the city.",
+  "channel": "meetup",
+  "url": "https://www.meetup.com/crazzyshuttlershyderabad/",
+  "handle": "crazzyshuttlers",
+  "source": "https://www.meetup.com/crazzyshuttlershyderabad"
+ },
+ {
+  "name": "Crazzy Shuttlers Bengaluru",
+  "city": "Bengaluru",
+  "cat": "sports",
+  "tags": [
+   "badminton",
+   "all levels"
+  ],
+  "blurb": "Badminton sessions across Bengaluru courts, open to all levels.",
+  "channel": "meetup",
+  "url": "https://www.meetup.com/crazzyshuttlersbengaluru/",
+  "handle": "crazzyshuttlers",
+  "source": "https://www.meetup.com/crazzyshuttlersbengaluru/"
+ },
+ {
+  "name": "HITEC Badminton Enthusiasts",
+  "city": "Hyderabad",
+  "cat": "sports",
+  "tags": [
+   "badminton",
+   "hitec city"
+  ],
+  "blurb": "For people who want a regular badminton partner near HITEC City.",
+  "channel": "meetup",
+  "url": "https://www.meetup.com/hitec-badminton-enthusiasts/",
+  "source": "https://www.meetup.com/hitec-badminton-enthusiasts/"
+ },
+ {
+  "name": "Sports Social",
+  "city": "Mumbai",
+  "cat": "sports",
+  "tags": [
+   "football",
+   "pickup games"
+  ],
+  "blurb": "70,000+ players and 100+ locations; organises football matches so games happen daily.",
+  "channel": "web",
+  "url": "https://www.sportssocial.in",
+  "source": "https://www.sportssocial.in/about-us"
+ },
+ {
+  "name": "Backpackers & City Freaks (BCF)",
+  "city": "Hyderabad",
+  "cat": "sports",
+  "tags": [
+   "football",
+   "volleyball",
+   "backpacking"
+  ],
+  "blurb": "Daily football and volleyball games plus weekend backpacking trips.",
+  "channel": "meetup",
+  "url": "https://www.meetup.com/hyderabad-backpackers-n-city-freaks/",
+  "source": "https://secure.meetup.com/find/in--hyderabad/meet-new-friends"
+ },
+ {
+  "name": "Hyderabad Hiking Enthusiasts",
+  "city": "Hyderabad",
+  "cat": "outdoors",
+  "tags": [
+   "hiking",
+   "weekend"
+  ],
+  "blurb": "Hikes around Hyderabad for a few hundred regulars.",
+  "channel": "meetup",
+  "url": "https://www.meetup.com/hyderabad-hiking-enthusiasts/",
+  "source": "https://www.meetup.com/topics/sports/in"
+ },
+ {
+  "name": "Pune Let's Play On Weekend",
+  "city": "Pune",
+  "cat": "sports",
+  "tags": [
+   "pickup games",
+   "weekend"
+  ],
+  "blurb": "Weekend pickup sport across Pune.",
+  "channel": "meetup",
+  "url": "https://www.meetup.com/pune-lets-play-on-weekend-sports/",
+  "source": "https://www.meetup.com/topics/sports/in"
+ },
+ {
+  "name": "Bangalore Travel Hippies",
+  "city": "Bengaluru",
+  "cat": "outdoors",
+  "tags": [
+   "travel",
+   "treks",
+   "weekend"
+  ],
+  "blurb": "Weekend travel and treks out of Bangalore, 16,000+ members.",
+  "channel": "meetup",
+  "url": "https://www.meetup.com/bangalore-travel-hippies-banjara-gypsy/",
+  "source": "https://meetup.com/topics/trekking"
+ },
+ {
+  "name": "Twin Cities Photography Club",
+  "city": "Hyderabad",
+  "cat": "creative",
+  "tags": [
+   "photography"
+  ],
+  "blurb": "Photography club for Hyderabad and Secunderabad.",
+  "channel": "meetup",
+  "url": "https://www.meetup.com/twin-cities-photography-club/",
+  "source": "https://meetup.com/topics/photo/in"
+ },
+ {
+  "name": "High Speed Photography Bangalore",
+  "city": "Bengaluru",
+  "cat": "creative",
+  "tags": [
+   "photography",
+   "technique"
+  ],
+  "blurb": "2,000+ photographers focused on high-speed and technical work.",
+  "channel": "meetup",
+  "url": "https://www.meetup.com/hsp-bangalore/",
+  "source": "https://meetup.com/topics/photo/in"
+ },
+ {
+  "name": "Pixean",
+  "city": "Mumbai",
+  "cat": "creative",
+  "tags": [
+   "photography",
+   "walks"
+  ],
+  "blurb": "Mumbai photography group exploring the city with cameras.",
+  "channel": "meetup",
+  "url": "https://www.meetup.com/pixean-mum/",
+  "source": "https://meetup.com/topics/photo/in"
+ },
+ {
+  "name": "Eastern Ghats Wildlife Society",
+  "city": "Hyderabad",
+  "cat": "outdoors",
+  "tags": [
+   "wildlife",
+   "nature",
+   "conservation"
+  ],
+  "blurb": "Nature lovers documenting and protecting the Eastern Ghats.",
+  "channel": "meetup",
+  "url": "https://www.meetup.com/eastern-ghats-wildlife-society/",
+  "source": "https://meetup.com/topics/trekking"
+ },
+ {
+  "name": "Mumbai Wildlife Enthusiast Meetup",
+  "city": "Mumbai",
+  "cat": "outdoors",
+  "tags": [
+   "wildlife",
+   "nature"
+  ],
+  "blurb": "Wildlife outings around Mumbai and the Western Ghats.",
+  "channel": "meetup",
+  "url": "https://www.meetup.com/mumbai-wildlife-enthusiast-meetup/",
+  "source": "https://meetup.com/topics/trekking"
+ },
+ {
+  "name": "Bangalore Wildlife Viewing Meetup",
+  "city": "Bengaluru",
+  "cat": "outdoors",
+  "tags": [
+   "wildlife",
+   "nature"
+  ],
+  "blurb": "Small group heading out to watch wildlife near Bangalore.",
+  "channel": "meetup",
+  "url": "https://www.meetup.com/bangalore-wildlife-viewing-meetup/",
+  "source": "https://meetup.com/topics/trekking"
+ },
+ {
+  "name": "HAPPY Mates",
+  "city": "Mumbai",
+  "cat": "social",
+  "tags": [
+   "travel",
+   "photography",
+   "social"
+  ],
+  "blurb": "20,000+ members doing trips, photowalks and social outings.",
+  "channel": "meetup",
+  "url": "https://www.meetup.com/happymates/",
+  "source": "https://meetup.com/topics/photo/in"
+ },
+ {
+  "name": "Let's Explore",
+  "city": "Bengaluru",
+  "cat": "outdoors",
+  "tags": [
+   "travel",
+   "exploring"
+  ],
+  "blurb": "14,000 explorers doing trips and outings from Bangalore.",
+  "channel": "meetup",
+  "url": "https://www.meetup.com/let-us-explore/",
+  "source": "https://meetup.com/topics/trekking"
+ },
+ {
+  "name": "Happy Mates Pune",
+  "city": "Pune",
+  "cat": "social",
+  "tags": [
+   "travel",
+   "social"
+  ],
+  "blurb": "Pune chapter of Happy Mates — trips, treks and social meets.",
+  "channel": "meetup",
+  "url": "https://www.meetup.com/happy-mates-pune/",
+  "source": "https://meetup.com/topics/photo/in"
+ },
+ {
+  "name": "Outdoor Adventure & Tourism",
+  "city": "Delhi",
+  "cat": "outdoors",
+  "tags": [
+   "adventure",
+   "tourism"
+  ],
+  "blurb": "13,000+ nature lovers doing outdoor trips from Delhi.",
+  "channel": "meetup",
+  "url": "https://www.meetup.com/www-aapindia-in/",
+  "source": "https://meetup.com/topics/trekking"
+ },
+ {
+  "name": "Travolution",
+  "city": "Bengaluru",
+  "cat": "outdoors",
+  "tags": [
+   "travel",
+   "weekend"
+  ],
+  "blurb": "Travel community running weekend trips.",
+  "channel": "meetup",
+  "url": "https://www.meetup.com/travolution/",
+  "source": "https://meetup.com/topics/trekking"
+ },
+ {
+  "name": "Hyderabad Fashion Photography Workshop",
+  "city": "Hyderabad",
+  "cat": "creative",
+  "tags": [
+   "photography",
+   "fashion",
+   "workshops"
+  ],
+  "blurb": "Fashion photography workshops and shoots for beginners.",
+  "channel": "meetup",
+  "url": "https://www.meetup.com/hyderabad-fashion-photography-workshop-for-beginners/",
+  "source": "https://meetup.com/topics/photo/in"
+ },
+ {
+  "name": "Gurgaon Wildlife and Bird Photography",
+  "city": "Gurgaon",
+  "cat": "outdoors",
+  "tags": [
+   "birding",
+   "photography"
+  ],
+  "blurb": "Birding and wildlife photography outings around Gurugram.",
+  "channel": "meetup",
+  "url": "https://www.meetup.com/gurgaon-wildlife-bird-photography/",
+  "source": "https://meetup.com/topics/trekking"
+ },
+ {
+  "name": "Delhi Photography Classes Meetup Group",
+  "city": "Delhi",
+  "cat": "creative",
+  "tags": [
+   "photography",
+   "beginner-friendly"
+  ],
+  "blurb": "Photography classes and practice shoots for beginners.",
+  "channel": "meetup",
+  "url": "https://www.meetup.com/delhi-photography-classes-meetup-group/",
+  "source": "https://meetup.com/topics/photo/in"
+ },
+ {
+  "name": "Pune Photography Classes Meetup Group",
+  "city": "Pune",
+  "cat": "creative",
+  "tags": [
+   "photography",
+   "beginner-friendly"
+  ],
+  "blurb": "Learn photography together with practice shoots around Pune.",
+  "channel": "meetup",
+  "url": "https://www.meetup.com/pune-photography-classes-meetup-group/",
+  "source": "https://meetup.com/topics/photo/in"
+ },
+ {
+  "name": "Badminton Games for Competition",
+  "city": "Bengaluru",
+  "cat": "sports",
+  "tags": [
+   "badminton",
+   "competitive"
+  ],
+  "blurb": "1,300 Bangalore shuttlers playing competitive games and tournaments.",
+  "channel": "meetup",
+  "url": "https://www.meetup.com/badminton-games-for-competition/",
+  "source": "https://www.meetup.com/topics/sports/in"
+ },
+ {
+  "name": "Bangalore Activity Group",
+  "city": "Bengaluru",
+  "cat": "social",
+  "tags": [
+   "activities",
+   "social"
+  ],
+  "blurb": "Mixed activity group — sport, outings and social meets.",
+  "channel": "meetup",
+  "url": "https://www.meetup.com/blractivitygroup/",
+  "source": "https://meetup.com/topics/photo/in"
+ },
+ {
+  "name": "Table Tennis Lovers in Delhi NCR",
+  "city": "Delhi",
+  "cat": "sports",
+  "tags": [
+   "table tennis"
+  ],
+  "blurb": "600+ players finding table tennis games across Delhi NCR.",
+  "channel": "meetup",
+  "url": "https://www.meetup.com/table-tennis-lovers-in-delhi-ncr/",
+  "source": "https://www.meetup.com/topics/sports/in"
+ },
+ {
+  "name": "Chennai Tennis Meetup",
+  "city": "Chennai",
+  "cat": "sports",
+  "tags": [
+   "tennis"
+  ],
+  "blurb": "Tennis players finding courts and partners in Chennai.",
+  "channel": "meetup",
+  "url": "https://www.meetup.com/chennai-tennis-meetup/",
+  "source": "https://www.meetup.com/topics/sports/in"
+ },
+ {
+  "name": "Delhi Sports & Recreation — Sirifort",
+  "city": "Delhi",
+  "cat": "sports",
+  "tags": [
+   "mixed sport",
+   "sirifort"
+  ],
+  "blurb": "Sport and recreation at Sirifort Sports Complex.",
+  "channel": "meetup",
+  "url": "https://www.meetup.com/sirifort/",
+  "source": "https://www.meetup.com/topics/sports/in"
+ },
+ {
+  "name": "Kondapur Badminton Club",
+  "city": "Hyderabad",
+  "cat": "sports",
+  "tags": [
+   "badminton",
+   "kondapur"
+  ],
+  "blurb": "Badminton club playing around Kondapur.",
+  "channel": "meetup",
+  "url": "https://www.meetup.com/kondapur-badminton-club/",
+  "source": "https://www.meetup.com/topics/sports/in"
+ },
+ {
+  "name": "Gurgaon Sports Fans Meetup Group",
+  "city": "Gurgaon",
+  "cat": "sports",
+  "tags": [
+   "mixed sport",
+   "social"
+  ],
+  "blurb": "Sports fans meeting to play and watch together in Gurugram.",
+  "channel": "meetup",
+  "url": "https://www.meetup.com/gurgaon-sports-fans-meetup-group/",
+  "source": "https://www.meetup.com/topics/sports/in"
+ },
+ {
+  "name": "Botanical Garden Joggers",
+  "city": "Noida",
+  "cat": "running",
+  "tags": [
+   "running",
+   "jogging"
+  ],
+  "blurb": "Joggers meeting at the Botanical Garden in Noida.",
+  "channel": "meetup",
+  "url": "https://www.meetup.com/botanical-garden-joggers/",
+  "source": "https://www.meetup.com/topics/sports/in"
+ },
+ {
+  "name": "JMW Delhi Weekend Activities",
+  "city": "Delhi",
+  "cat": "social",
+  "tags": [
+   "weekend",
+   "activities"
+  ],
+  "blurb": "Weekend activity updates and meets across Delhi.",
+  "channel": "meetup",
+  "url": "https://www.meetup.com/jmw-hobbies-and-events/",
+  "source": "https://meetup.com/topics/photo/in"
+ },
+ {
+  "name": "EDGE Adventures",
+  "city": "Bengaluru",
+  "cat": "outdoors",
+  "tags": [
+   "adventure",
+   "outdoors"
+  ],
+  "blurb": "Adventure and outdoor activity group.",
+  "channel": "meetup",
+  "url": "https://www.meetup.com/edgeadventure/",
+  "source": "https://meetup.com/topics/trekking"
+ }
+]

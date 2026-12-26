@@ -23,8 +23,11 @@ export const VERIFY_FRESH_DAYS = 60;
  * the join link within the last 60 days and saw it working and active. It is our
  * check, not WhatsApp/Instagram/Telegram's own verification.
  */
-export function isVerified(c: Pick<Community, 'status' | 'source' | 'linkCheck'>, now = Date.now()): boolean {
+export function isVerified(c: Pick<Community, 'status' | 'source' | 'linkCheck' | 'sourceOnly'>, now = Date.now()): boolean {
   if (c.status !== 'approved') return false;
+  // Found in someone else's write-up and never opened by us. It can be listed;
+  // it cannot wear our seal.
+  if (c.sourceOnly) return false;
   if (c.linkCheck && !c.linkCheck.ok) return false;
   const cutoff = new Date(now - VERIFY_FRESH_DAYS * 86400000).toISOString().slice(0, 10);
   return (c.linkCheck?.on ?? c.source.verifiedOn) >= cutoff;

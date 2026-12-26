@@ -65,7 +65,7 @@ export function DetailView({ c, all }: { c: Community; all: Community[] }) {
               <div><dt><Users size={12} style={{ display: 'inline', verticalAlign: '-1px' }} /> Who</dt><dd>{who}{level}{c.audience.ageNote ? ` · ${c.audience.ageNote}` : ''}</dd></div>
               <div><dt><IndianRupee size={12} style={{ display: 'inline', verticalAlign: '-1px' }} /> Cost</dt><dd>{price}{c.pricing.note ? <span style={{ display: 'block', fontWeight: 400, fontSize: '.8rem', color: 'var(--muted)' }}>{c.pricing.note}</span> : null}</dd></div>
               <div><dt>Size</dt><dd>{c.size.bucket === 'unknown' ? 'Not published' : `${c.size.bucket} people`}{c.size.note ? <span style={{ display: 'block', fontWeight: 400, fontSize: '.8rem', color: 'var(--muted)' }}>{c.size.note}</span> : null}</dd></div>
-              <div><dt><CalendarCheck size={12} style={{ display: 'inline', verticalAlign: '-1px' }} /> Last checked</dt><dd>{fmtDate(c.source.verifiedOn)}{activityLine(c.source.activitySignal) && <span style={{ display: 'block', fontWeight: 400, fontSize: '.8rem', color: 'var(--muted)' }}>{activityLine(c.source.activitySignal)}</span>}</dd></div>
+              <div><dt><CalendarCheck size={12} style={{ display: 'inline', verticalAlign: '-1px' }} /> {c.sourceOnly ? 'Listed on' : 'Last checked'}</dt><dd>{fmtDate(c.source.verifiedOn)}{activityLine(c.source.activitySignal) && <span style={{ display: 'block', fontWeight: 400, fontSize: '.8rem', color: 'var(--muted)' }}>{activityLine(c.source.activitySignal)}</span>}</dd></div>
             </dl>
             {c.tags.length > 0 && <div className="tags">{c.tags.map((t) => <span key={t}>{t}</span>)}</div>}
           </div>

@@ -10,6 +10,7 @@ import { COMMUNITIES_DISCOVERED } from '@/data/communities-discovered';
 import { COMMUNITIES_MEETUP_NOV } from '@/data/communities-meetup-nov';
 import { COMMUNITIES_WORLD } from '@/data/communities-world';
 import { COMMUNITIES_SOCIAL } from '@/data/communities-social';
+import { GENZ_2026 } from '@/data/communities-genz';
 import { UPDATES, REMOVED, VERIFIED_ON } from '@/data/communities-updates';
 
 /** Apply the dated verification layer (data/communities-updates.ts) to seed rows. */
@@ -34,6 +35,7 @@ export const COMMUNITIES: Community[] = [
   ...COMMUNITIES_MEETUP_NOV,
   ...COMMUNITIES_WORLD,
   ...COMMUNITIES_SOCIAL,
+  ...GENZ_2026,
 ];
 
 export function bySlug(slug: string): Community | undefined {

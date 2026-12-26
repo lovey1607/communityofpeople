@@ -49,3 +49,4 @@ next-env.d.ts
 /.pgsql
 seed/generated-logins.json
 .env.neon
+research/existing.json

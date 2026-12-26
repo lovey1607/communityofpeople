@@ -55,6 +55,13 @@ export type Community = {
   /** Our own check of the join link: opened on `on`, worked, with what the platform showed (members, last post). */
   linkCheck?: { ok: boolean; on: string; members?: string; evidence?: string };
   status: 'approved' | 'unverified';
+  /**
+   * The listing came from a published source (an article, a directory page) and
+   * we have NOT opened its join link ourselves. Such a row is shown like any
+   * other, but can never carry the verified seal — the seal means WE looked.
+   * Clear this flag only by actually opening the link and filling in linkCheck.
+   */
+  sourceOnly?: boolean;
   featured?: boolean;
   imageUrl: string | null;
   createdAt: string;
