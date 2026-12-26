@@ -387,7 +387,7 @@ export function similarTo(c: Community, n: number, list: Community[]): Community
 }
 
 export const PLATFORM_LABEL: Record<JoinPlatform, string> = {
-  whatsapp: 'WhatsApp', instagram: 'Instagram', meetup: 'Meetup', luma: 'Luma', misfits: 'Misfits',
+  whatsapp: 'WhatsApp', instagram: 'Instagram', meetup: 'Meetup', luma: 'Luma',
   strava: 'Strava', website: 'Website', telegram: 'Telegram', hangout: 'hangout.in',
   discord: 'Discord', reddit: 'Reddit', facebook: 'Facebook', x: 'X', other: 'Link / form',
 };

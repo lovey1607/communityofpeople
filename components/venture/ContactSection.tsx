@@ -128,7 +128,7 @@ export function ContactSection() {
                   <div>
                     <div style={{ fontSize: 13, fontWeight: 800, color: 'var(--ink)' }}>Enterprise Procurement Desk</div>
                     <div style={{ fontSize: 12, color: 'var(--ink-2)', marginTop: 2 }}>
-                      contact@communityofemployees.com
+                      contact@communityofpeople.com
                     </div>
                   </div>
                 </div>

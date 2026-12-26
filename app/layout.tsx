@@ -5,17 +5,24 @@
 // ============================================================
 
 import type { Metadata } from 'next';
+import { coverage } from '@/lib/communities/stats';
 import './globals.css';
 import { ThemeProvider } from '@/components/ThemeProvider';
 import { ToastContainer } from '@/components/ui/ToastNotification';
 import { AuthModal } from '@/components/auth/AuthModal';
 import { SessionProvider } from '@/components/SessionProvider';
 
+const COVER = coverage();
+
 export const metadata: Metadata = {
+  // Set GOOGLE_SITE_VERIFICATION in Vercel; absent, no tag is emitted.
+  ...(process.env.GOOGLE_SITE_VERIFICATION
+    ? { verification: { google: process.env.GOOGLE_SITE_VERIFICATION } }
+    : {}),
   metadataBase: new URL(process.env.APP_URL || 'https://communityofpeople.com'),
   title: 'Community of People — find your people near you',
   description:
-    'Real, active communities on WhatsApp, Telegram, Discord, Instagram, Reddit and Meetup — in 98 cities, plus creator-run groups and causes. One tap to join.',
+    `Real, active communities on WhatsApp, Telegram, Discord, Instagram, Reddit and Meetup — in ${COVER.cities} cities across ${COVER.countries} countries, plus creator-run groups and causes. One tap to join.`,
   keywords: 'communities, run clubs, whatsapp groups, telegram groups, discord servers, creator communities, meetups, Gurgaon, Delhi NCR, Mumbai, Bengaluru, Jaipur',
   openGraph: {
     title: 'Community of People — find your people',

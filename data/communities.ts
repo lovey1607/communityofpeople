@@ -26,7 +26,7 @@ export type CommunityCategory =
   | 'professional' | 'games' | 'dating' | 'men' | 'women' | 'civic' | 'other';
 
 export type JoinPlatform =
-  | 'whatsapp' | 'instagram' | 'meetup' | 'luma' | 'misfits' | 'strava'
+  | 'whatsapp' | 'instagram' | 'meetup' | 'luma' | 'strava'
   | 'website' | 'telegram' | 'hangout' | 'discord' | 'reddit' | 'facebook' | 'x' | 'other';
 
 export type Community = {
