@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   ...(process.env.GOOGLE_SITE_VERIFICATION
     ? { verification: { google: process.env.GOOGLE_SITE_VERIFICATION } }
     : {}),
-  metadataBase: new URL(process.env.APP_URL || 'https://communityofpeople.com'),
+  metadataBase: new URL(SITE_URL),
   title: 'Community of People — find your people near you',
   description:
     `Real, active communities on WhatsApp, Telegram, Discord, Instagram, Reddit and Meetup — in ${COVER.cities} cities across ${COVER.countries} countries, plus creator-run groups and causes. One tap to join.`,
