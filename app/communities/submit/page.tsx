@@ -62,7 +62,7 @@ export default async function SubmitPage({
         </a>
         <p className="sub-alt">
           Not on WhatsApp? <Link href="/communities/submit/form">Fill the form instead</Link> — or
-          email <a href="mailto:contact@communityofemployees.com">contact@communityofemployees.com</a>.
+          email <a href="mailto:hicommunityofpeople@gmail.com">hicommunityofpeople@gmail.com</a>.
         </p>
 
         <h2 className="sub-h2">What to send</h2>

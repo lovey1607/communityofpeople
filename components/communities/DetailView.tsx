@@ -8,6 +8,7 @@ import { Mark } from './Mark';
 import { CardPhoto } from './CardPhoto';
 import { SimilarGrid } from './SimilarGrid';
 import { VerifiedBadge } from './VerifiedBadge';
+import { activityLine, scheduleLine } from '@/lib/communities/schedule';
 
 function fmtDate(iso: string) {
   const d = new Date(iso);
@@ -59,12 +60,12 @@ export function DetailView({ c, all }: { c: Community; all: Community[] }) {
             )}
             <p className="desc">{c.description}</p>
             <dl className="meta">
-              <div><dt><Clock size={12} style={{ display: 'inline', verticalAlign: '-1px' }} /> When</dt><dd>{c.meets.summary ?? ({ weekly: 'Weekly', fortnightly: 'Fortnightly', monthly: 'Monthly', irregular: 'Pop-up — see their page', unknown: 'See their page' }[c.meets.cadence])}</dd></div>
+              <div><dt><Clock size={12} style={{ display: 'inline', verticalAlign: '-1px' }} /> When</dt><dd>{scheduleLine(c.meets) ?? 'See their page'}</dd></div>
               <div><dt><MapPin size={12} style={{ display: 'inline', verticalAlign: '-1px' }} /> Where</dt><dd>{c.city === 'Online' ? whereLabel(c) : <>{c.area ?? c.city}{c.area ? `, ${c.city}` : ''}</>}</dd></div>
               <div><dt><Users size={12} style={{ display: 'inline', verticalAlign: '-1px' }} /> Who</dt><dd>{who}{level}{c.audience.ageNote ? ` · ${c.audience.ageNote}` : ''}</dd></div>
               <div><dt><IndianRupee size={12} style={{ display: 'inline', verticalAlign: '-1px' }} /> Cost</dt><dd>{price}{c.pricing.note ? <span style={{ display: 'block', fontWeight: 400, fontSize: '.8rem', color: 'var(--muted)' }}>{c.pricing.note}</span> : null}</dd></div>
               <div><dt>Size</dt><dd>{c.size.bucket === 'unknown' ? 'Not published' : `${c.size.bucket} people`}{c.size.note ? <span style={{ display: 'block', fontWeight: 400, fontSize: '.8rem', color: 'var(--muted)' }}>{c.size.note}</span> : null}</dd></div>
-              <div><dt><CalendarCheck size={12} style={{ display: 'inline', verticalAlign: '-1px' }} /> Last checked</dt><dd>{fmtDate(c.source.verifiedOn)}<span style={{ display: 'block', fontWeight: 400, fontSize: '.8rem', color: 'var(--muted)' }}>{c.source.activitySignal}</span></dd></div>
+              <div><dt><CalendarCheck size={12} style={{ display: 'inline', verticalAlign: '-1px' }} /> Last checked</dt><dd>{fmtDate(c.source.verifiedOn)}{activityLine(c.source.activitySignal) && <span style={{ display: 'block', fontWeight: 400, fontSize: '.8rem', color: 'var(--muted)' }}>{activityLine(c.source.activitySignal)}</span>}</dd></div>
             </dl>
             {c.tags.length > 0 && <div className="tags">{c.tags.map((t) => <span key={t}>{t}</span>)}</div>}
           </div>
@@ -96,7 +97,7 @@ export function DetailView({ c, all }: { c: Community; all: Community[] }) {
             )}
             <div className="cop-src">
               Source: <a href={c.source.url} target="_blank" rel="noopener noreferrer">{new URL(c.source.url).hostname.replace('www.', '')}</a> · checked {fmtDate(c.source.verifiedOn)}.
-              Run this community? <a href={`mailto:contact@communityofemployees.com?subject=${encodeURIComponent(`Claim listing: ${c.name}`)}`}>Claim or correct this listing</a>.
+              Run this community? <a href={`mailto:hicommunityofpeople@gmail.com?subject=${encodeURIComponent(`Claim listing: ${c.name}`)}`}>Claim or correct this listing</a>.
             </div>
           </aside>
         </div>

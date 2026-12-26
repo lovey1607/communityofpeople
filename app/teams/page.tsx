@@ -1205,8 +1205,8 @@ export default function HomePage() {
             </div>
             <p style={{ marginTop: '1.4rem', fontSize: '.85rem', opacity: 0.85 }}>
               Questions first?{' '}
-              <a href="mailto:contact@communityofemployees.com" style={{ textDecoration: 'underline' }}>
-                contact@communityofemployees.com
+              <a href="mailto:hicommunityofpeople@gmail.com" style={{ textDecoration: 'underline' }}>
+                hicommunityofpeople@gmail.com
               </a>
             </p>
           </div>
@@ -1249,7 +1249,7 @@ export default function HomePage() {
                 <li><Link href="/legal/terms">Terms of use</Link></li>
                 <li><Link href="/legal/privacy">Privacy policy</Link></li>
                 <li><Link href="/legal/disclaimer">Disclaimer</Link></li>
-                <li><a href="mailto:contact@communityofemployees.com">Contact</a></li>
+                <li><a href="mailto:hicommunityofpeople@gmail.com">Contact</a></li>
               </ul>
             </div>
           </div>

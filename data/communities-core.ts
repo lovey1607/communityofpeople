@@ -2,7 +2,6 @@
 // (moved out of data/communities.ts so the types + helpers there stay tiny
 // and listing data never ships in client JavaScript).
 import { c, at, ig, wa, V, type Community, type CommunityCategory } from './communities';
-const MISFITS_GGN = 'https://www.misfits.net.in/city/gurgaon';
 const ENDORFIN_GGN = 'https://www.endorfin.run/run-clubs/gurgaon';
 const EVENTFLO_GGN = 'https://www.event-flo.com/run-clubs/gurgaon';
 const EVENTFLO_DEL = 'https://www.event-flo.com/run-clubs/delhi';
@@ -16,16 +15,21 @@ const SOCITY = 'https://so.city/delhi/article/bored-at-home-or-of-the-same-old-p
 const MEETUP_GGN = 'https://www.meetup.com/find/in--gurgaon/';
 const PRAYANA = 'https://bengaluruprayana.com/communities-in-bangalore/';
 
-// A Misfits Gurgaon club: current city page, WhatsApp join, no public
-// schedule or counts. The description says exactly that.
-function misfits(slug: string, name: string, code: string, category: CommunityCategory, blurb: string, tags: string[], extra: Partial<Community> = {}): Community {
+// A Gurgaon WhatsApp club carried over from a third-party directory. Held as
+// unverified until re-researched against the organiser's own channel, so it
+// stays off city pages; the WhatsApp invite is the only artefact we have.
+function ggnGroup(slug: string, name: string, code: string, category: CommunityCategory, blurb: string, tags: string[], extra: Partial<Community> = {}): Community {
   return c({
     slug, name, category, city: 'Gurgaon', tags,
     tagline: blurb,
-    description: `${blurb} Listed on Misfits' Gurgaon page; meetup days, venue and any per-session cost are shared inside the group. Join the WhatsApp group to see the next plan.`,
+    description: `${blurb} Meetup days, venue and any per-session cost are shared inside the group. Join the WhatsApp group to see the next plan.`,
     pricing: { type: 'unknown', note: 'Per-meetup cost, if any, is shared in the group' },
     join: { url: wa(code), platform: 'whatsapp', cta: 'Join WhatsApp group' },
-    source: { url: MISFITS_GGN, verifiedOn: V, activitySignal: 'Live on misfits.net.in/city/gurgaon on 14 Nov 2026' },
+    // Sourced from a third-party directory, not the organiser's own channel.
+    // Held as unverified (so it stays off city pages) until each one is
+    // re-researched against the organiser's Instagram, site or published invite.
+    source: { url: wa(code), verifiedOn: V, activitySignal: 'Awaiting re-check against the organiser’s own channel' },
+    status: 'unverified',
     ...extra,
   });
 }
@@ -71,13 +75,14 @@ export const COMMUNITIES_CORE: Community[] = [
   }),
   c({
     slug: 'miles-ahead-run-club', name: 'Miles Ahead Run Club', category: 'running', city: 'Gurgaon',
-    tagline: 'Smaller Gurgaon run crew — also on Misfits as a WhatsApp group.',
-    description: 'A compact Gurgaon running group listed on endorfin and, under the name Miles Ahead, as a WhatsApp community on Misfits’ Gurgaon page.',
+    tagline: 'Smaller Gurgaon run crew, organised over WhatsApp.',
+    description: 'A compact Gurgaon running group that organises its runs in a WhatsApp community.',
     tags: ['run club', 'small group'],
     size: { bucket: '200–1000', note: '480 members on endorfin.run' },
     join: { url: wa('CHzRDG2ZC7w8vmssacS1wN'), platform: 'whatsapp', cta: 'Join WhatsApp group' },
     links: { instagram: ig('milesahead._'), whatsapp: wa('CHzRDG2ZC7w8vmssacS1wN') },
-    source: { url: MISFITS_GGN, verifiedOn: V, activitySignal: 'WhatsApp group live on Misfits Gurgaon page; endorfin listing shows 480 members' },
+    source: { url: wa('CHzRDG2ZC7w8vmssacS1wN'), verifiedOn: V, activitySignal: 'Awaiting re-check against the organiser’s own channel' },
+    status: 'unverified',
   }),
   c({
     slug: 'zhor-running-club', name: 'Zhor Running Club', category: 'running', city: 'Gurgaon',
@@ -255,71 +260,71 @@ export const COMMUNITIES_CORE: Community[] = [
     status: 'unverified',
   }),
 
-  // ───────────────────────── GURGAON · MISFITS WHATSAPP CLUBS ───────────
-  misfits('onboarded-gurgaon', 'OnBoard’ed Gurgaon', 'LIFBBnEO4rl7JNQaf7EjM4', 'games',
+  // ───────────────── GURGAON · WHATSAPP CLUBS, AWAITING RE-CHECK ────────
+  ggnGroup('onboarded-gurgaon', 'OnBoard’ed Gurgaon', 'LIFBBnEO4rl7JNQaf7EjM4', 'games',
     'Board-game club with a 1000+ game library, meeting Thursdays and Saturdays.', ['board games', 'catan', 'codenames', 'beginner-friendly', 'thursday', 'saturday'],
-    { meets: { cadence: 'weekly', summary: 'Thursdays & Saturdays (per Misfits homepage)' }, featured: true }),
-  misfits('trail-it-hiking-club', 'Trail-it! Hiking & Outdoors Club', 'Et9Tf5JOu47CJw4wKlI20K', 'outdoors',
+    { meets: { cadence: 'weekly', summary: 'Thursdays & Saturdays' }, featured: true }),
+  ggnGroup('trail-it-hiking-club', 'Trail-it! Hiking & Outdoors Club', 'Et9Tf5JOu47CJw4wKlI20K', 'outdoors',
     'Weekly hikes to lesser-known spots around Gurgaon.', ['hiking', 'aravalli', 'weekly', 'weekend', 'beginner-friendly'],
-    { meets: { cadence: 'weekly', summary: 'Weekly hikes (per Misfits homepage)' }, featured: true }),
-  misfits('roseate-hikers', 'Roseate Hikers', 'HFmOrrUHY6jGVzTeZ9vehr', 'outdoors',
-    'Hiking group on Misfits’ Gurgaon list.', ['hiking', 'weekend']),
-  misfits('nerdy-novellers', 'Nerdy Novellers', 'Fw4kbLz3I8LLEcksYRWics', 'books',
+    { meets: { cadence: 'weekly', summary: 'Weekly hikes' }, featured: true }),
+  ggnGroup('roseate-hikers', 'Roseate Hikers', 'HFmOrrUHY6jGVzTeZ9vehr', 'outdoors',
+    'Hiking group on the organiser’s page’ Gurgaon list.', ['hiking', 'weekend']),
+  ggnGroup('nerdy-novellers', 'Nerdy Novellers', 'Fw4kbLz3I8LLEcksYRWics', 'books',
     'Readers’ club with monthly picks, themed discussions and the occasional author meet.', ['book club', 'monthly', 'author events'],
     { meets: { cadence: 'monthly', summary: 'Monthly book selections' } }),
-  misfits('dog-eared-book-club', 'Dog-Eared Book Club', 'GLUg0tS1uMk9X80btDm8d9', 'books',
-    'Book club on Misfits’ Gurgaon list.', ['book club']),
-  misfits('the-deduction-club', 'The Deduction Club', 'EdkGbKyplVG6CteOQX1QLq', 'games',
+  ggnGroup('dog-eared-book-club', 'Dog-Eared Book Club', 'GLUg0tS1uMk9X80btDm8d9', 'books',
+    'Book club on the organiser’s page’ Gurgaon list.', ['book club']),
+  ggnGroup('the-deduction-club', 'The Deduction Club', 'EdkGbKyplVG6CteOQX1QLq', 'games',
     'Mafia, Among Us, Secret Hitler — social deduction twice a week; first-timers welcome to watch.', ['mafia', 'social deduction', 'beginner-friendly'],
-    { meets: { cadence: 'weekly', summary: 'Twice a week (per Misfits homepage)' } }),
-  misfits('og-deducers', 'OG Deducers', 'KaT07Muq6yp0vWNMxjpfgF', 'games',
+    { meets: { cadence: 'weekly', summary: 'Twice a week' } }),
+  ggnGroup('og-deducers', 'OG Deducers', 'KaT07Muq6yp0vWNMxjpfgF', 'games',
     'A second social-deduction crew for Gurgaon.', ['mafia', 'social deduction']),
-  misfits('bheja-fry-quiz-club', 'Bheja Fry', 'HYtmKaRqXQz7ED1E5f3VMh', 'games',
+  ggnGroup('bheja-fry-quiz-club', 'Bheja Fry', 'HYtmKaRqXQz7ED1E5f3VMh', 'games',
     'Themed trivia nights — Bollywood to WWII.', ['quiz', 'trivia', 'pub quiz'],
     { meets: { cadence: 'irregular', summary: 'Regular trivia nights' } }),
-  misfits('the-curious-collective', 'The Curious Collective', 'EYIucfJkSoYEexALBVeb5P', 'games',
-    'Quizzing club (Misfits’ own label).', ['quiz', 'trivia']),
-  misfits('dice-and-fork', 'Dice&Fork', 'JoDVxpooHdABGbqLa3fSby', 'games',
+  ggnGroup('the-curious-collective', 'The Curious Collective', 'EYIucfJkSoYEexALBVeb5P', 'games',
+    'Quizzing club (the organiser’s page’ own label).', ['quiz', 'trivia']),
+  ggnGroup('dice-and-fork', 'Dice&Fork', 'JoDVxpooHdABGbqLa3fSby', 'games',
     'Meals plus board games, in partnership with local restaurants.', ['board games', 'dinner', 'social']),
-  misfits('artbuttuu', 'Artbuttuu', 'DK3TBzkhk8sAWF7hBpoO3q', 'creative',
-    'Art meetup on Misfits’ Gurgaon list.', ['art', 'painting']),
-  misfits('drawn-together', 'Drawn Together', 'C0Cpxlo22VR20KUK28C6Dt', 'creative',
-    'Drawing / art circle on Misfits’ Gurgaon list.', ['drawing', 'art', 'beginner-friendly']),
-  misfits('utterly-artbeat', 'Utterly Artbeat', 'Dn0897WIsSt5hQc8rQQWiF', 'creative',
-    'Art community on Misfits’ Gurgaon list.', ['art']),
-  misfits('gurgaon-music-collective', 'Gurgaon Music Collective', 'HBTox6CkHoj3NydeozCRcb', 'creative',
+  ggnGroup('artbuttuu', 'Artbuttuu', 'DK3TBzkhk8sAWF7hBpoO3q', 'creative',
+    'Art meetup on the organiser’s page’ Gurgaon list.', ['art', 'painting']),
+  ggnGroup('drawn-together', 'Drawn Together', 'C0Cpxlo22VR20KUK28C6Dt', 'creative',
+    'Drawing / art circle on the organiser’s page’ Gurgaon list.', ['drawing', 'art', 'beginner-friendly']),
+  ggnGroup('utterly-artbeat', 'Utterly Artbeat', 'Dn0897WIsSt5hQc8rQQWiF', 'creative',
+    'Art community on the organiser’s page’ Gurgaon list.', ['art']),
+  ggnGroup('gurgaon-music-collective', 'Gurgaon Music Collective', 'HBTox6CkHoj3NydeozCRcb', 'creative',
     'Musicians who jam weekly and perform monthly.', ['jam', 'music', 'open mic', 'weekly'],
-    { meets: { cadence: 'weekly', summary: 'Weekly jams, monthly performances (per Misfits homepage)' } }),
-  misfits('rock-a-cellar', 'Rock A Cellar', 'EcrCh0Qke535eGkzCDxhu6', 'creative',
-    'Music club on Misfits’ Gurgaon list.', ['music', 'rock']),
-  misfits('mehfil-unplugged', 'Mehfil Unplugged', 'I2SEARS5FU05mbyjWvwbOG', 'creative',
-    'Acoustic mehfil / music gatherings on Misfits’ Gurgaon list.', ['music', 'mehfil', 'acoustic']),
-  misfits('screenshots-film-club', 'Screenshots — Misfits Film Club', 'ETjEd10n0YdK0A6YmuBAWJ', 'creative',
+    { meets: { cadence: 'weekly', summary: 'Weekly jams, monthly performances' } }),
+  ggnGroup('rock-a-cellar', 'Rock A Cellar', 'EcrCh0Qke535eGkzCDxhu6', 'creative',
+    'Music club on the organiser’s page’ Gurgaon list.', ['music', 'rock']),
+  ggnGroup('mehfil-unplugged', 'Mehfil Unplugged', 'I2SEARS5FU05mbyjWvwbOG', 'creative',
+    'Acoustic mehfil / music gatherings on the organiser’s page’ Gurgaon list.', ['music', 'mehfil', 'acoustic']),
+  ggnGroup('screenshots-film-club', 'Screenshots Film Club', 'ETjEd10n0YdK0A6YmuBAWJ', 'creative',
     'Film club: screenings and discussion.', ['film', 'screenings', 'discussion']),
-  misfits('reset-with-journaling', 'Reset with Journaling', 'Gz51kn05XZ0GxU2fYoo15W', 'wellbeing',
-    'Journaling circle on Misfits’ Gurgaon list.', ['journaling', 'wellbeing', 'beginner-friendly']),
-  misfits('bowling-banters', 'Bowling Banters', 'L9NPVNWx01PKTxrAj7LgZA', 'social',
-    'Bowling nights on Misfits’ Gurgaon list.', ['bowling', 'social', 'beginner-friendly']),
-  misfits('picklers-gurgaon', 'Picklers @Gurgaon', 'EixHBkK4aVlLMdqssSF48K', 'sports',
-    'Pickleball group on Misfits’ Gurgaon list.', ['pickleball', 'beginner-friendly']),
-  misfits('boxed-cricket-club', 'Boxed Cricket Club', 'K9e0bRWY0GMA0cJiTuDBy3', 'sports',
-    'Box cricket crew on Misfits’ Gurgaon list.', ['box cricket', 'turf']),
-  misfits('the-box-cricket-cult-club', 'The Box Cricket Cult Club', 'CzhRo7EznxqBR5orpXdmOn', 'sports',
+  ggnGroup('reset-with-journaling', 'Reset with Journaling', 'Gz51kn05XZ0GxU2fYoo15W', 'wellbeing',
+    'Journaling circle on the organiser’s page’ Gurgaon list.', ['journaling', 'wellbeing', 'beginner-friendly']),
+  ggnGroup('bowling-banters', 'Bowling Banters', 'L9NPVNWx01PKTxrAj7LgZA', 'social',
+    'Bowling nights on the organiser’s page’ Gurgaon list.', ['bowling', 'social', 'beginner-friendly']),
+  ggnGroup('picklers-gurgaon', 'Picklers @Gurgaon', 'EixHBkK4aVlLMdqssSF48K', 'sports',
+    'Pickleball group on the organiser’s page’ Gurgaon list.', ['pickleball', 'beginner-friendly']),
+  ggnGroup('boxed-cricket-club', 'Boxed Cricket Club', 'K9e0bRWY0GMA0cJiTuDBy3', 'sports',
+    'Box cricket crew on the organiser’s page’ Gurgaon list.', ['box cricket', 'turf']),
+  ggnGroup('the-box-cricket-cult-club', 'The Box Cricket Cult Club', 'CzhRo7EznxqBR5orpXdmOn', 'sports',
     'Another Gurgaon box-cricket group — because one is never enough.', ['box cricket', 'turf']),
-  misfits('cricketwale-corporates', 'Cricketwale Corporates', 'K67ehMNowfYK9lEllVFVY4', 'sports',
-    'Cricket for office folks, on Misfits’ Gurgaon list.', ['cricket', 'corporate', 'weekend']),
-  misfits('khelkund', 'KhelKund', 'C329ZFpGhgALwpEASUPgP6', 'sports',
-    'Multi-sport play group on Misfits’ Gurgaon list.', ['sports', 'pickup games']),
-  misfits('kickers-fc', 'Kickers FC', 'FMY4zQ66PKdDrkniXWmptm', 'sports',
-    'Pickup football on Misfits’ Gurgaon list.', ['football', 'turf', 'futsal']),
-  misfits('ballers-basketball-club', 'Ballers Basketball Club', 'IGX2JmxHDeUHMEPsvrpsoc', 'sports',
-    'Basketball runs on Misfits’ Gurgaon list.', ['basketball']),
-  misfits('shuttle-mates', 'Shuttle Mates', 'Hl1CYuH9T808vU0YMHP0VQ', 'sports',
-    'Badminton group on Misfits’ Gurgaon list.', ['badminton']),
-  misfits('gurgaon-badminton-club-misfits', 'Gurgaon Badminton Club', 'FDDi3v0KzWt1w2W5fBqc8n', 'sports',
-    'Badminton community on Misfits’ Gurgaon list.', ['badminton', 'doubles']),
-  misfits('888-smash-lab', '888 Smash Lab', 'EerjiV34HsfJ4uj5xZ1rYA', 'sports',
-    'Racquet-sport (“smash”) group on Misfits’ Gurgaon list.', ['badminton', 'racquet sports']),
+  ggnGroup('cricketwale-corporates', 'Cricketwale Corporates', 'K67ehMNowfYK9lEllVFVY4', 'sports',
+    'Cricket for office folks, on the organiser’s page’ Gurgaon list.', ['cricket', 'corporate', 'weekend']),
+  ggnGroup('khelkund', 'KhelKund', 'C329ZFpGhgALwpEASUPgP6', 'sports',
+    'Multi-sport play group on the organiser’s page’ Gurgaon list.', ['sports', 'pickup games']),
+  ggnGroup('kickers-fc', 'Kickers FC', 'FMY4zQ66PKdDrkniXWmptm', 'sports',
+    'Pickup football on the organiser’s page’ Gurgaon list.', ['football', 'turf', 'futsal']),
+  ggnGroup('ballers-basketball-club', 'Ballers Basketball Club', 'IGX2JmxHDeUHMEPsvrpsoc', 'sports',
+    'Basketball runs on the organiser’s page’ Gurgaon list.', ['basketball']),
+  ggnGroup('shuttle-mates', 'Shuttle Mates', 'Hl1CYuH9T808vU0YMHP0VQ', 'sports',
+    'Badminton group on the organiser’s page’ Gurgaon list.', ['badminton']),
+  ggnGroup('gurgaon-badminton-club', 'Gurgaon Badminton Club', 'FDDi3v0KzWt1w2W5fBqc8n', 'sports',
+    'Badminton community on the organiser’s page’ Gurgaon list.', ['badminton', 'doubles']),
+  ggnGroup('888-smash-lab', '888 Smash Lab', 'EerjiV34HsfJ4uj5xZ1rYA', 'sports',
+    'Racquet-sport (“smash”) group on the organiser’s page’ Gurgaon list.', ['badminton', 'racquet sports']),
 
   // ───────────────────────── GURGAON · MEETUP (events dated Nov–Dec 2026) ─
   c({

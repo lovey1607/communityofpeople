@@ -57,7 +57,9 @@ export async function getCommunity(slug: string): Promise<Community | undefined>
 
 /** What a city page sends to the browser: that city's slice + picker counts. */
 export async function getCityPayload(city: string) {
-  const list = await getAllCommunities();
+  // Only listings the page will actually render. Counting rows we then hide was
+  // telling people a city had 138 groups when 94 were reachable.
+  const list = (await getAllCommunities()).filter((c) => c.status === 'approved');
   return {
     all: cityPoolOf(list, city),
     cityCounts: countByCity(list),

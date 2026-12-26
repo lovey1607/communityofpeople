@@ -25,7 +25,7 @@ export default function CitiesPage() {
   // site. It counts by destination, not by raw city name: Noida, Faridabad,
   // Thane and the like roll into their metro, which is how the site browses.
   const counts = new Map<string, number>();
-  for (const [city, n] of Object.entries(countByCity(COMMUNITIES))) {
+  for (const [city, n] of Object.entries(countByCity(COMMUNITIES.filter((c) => c.status === 'approved')))) {
     if (n > 0 && city !== 'Online') counts.set(city, n);
   }
 

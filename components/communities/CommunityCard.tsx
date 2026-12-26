@@ -9,6 +9,7 @@ import { Mark } from './Mark';
 import { CAT_EMOJI } from './emoji';
 import { CardPhoto } from './CardPhoto';
 import { VerifiedBadge } from './VerifiedBadge';
+import { isStaleNext } from '@/lib/communities/schedule';
 
 export function priceLabel(c: Scored): string {
   switch (c.pricing.type) {
@@ -25,7 +26,9 @@ export function audienceLabel(c: Scored): string {
   return c.audience.level === 'beginner' || c.tags.includes('beginner-friendly') ? 'Beginner-friendly' : 'Open to all';
 }
 export function cadenceLabel(c: Scored): string {
-  if (c.meets.summary) return c.meets.summary;
+  // A "Next: … 3 Dec 2026" line that has already passed is dropped in favour of
+  // the recurring schedule — see lib/communities/schedule.ts.
+  if (c.meets.summary && !isStaleNext(c.meets.summary)) return c.meets.summary;
   const m: Record<string, string> = { weekly: 'Weekly', fortnightly: 'Fortnightly', monthly: 'Monthly', irregular: 'Pop-up', unknown: 'See their page' };
   return m[c.meets.cadence];
 }

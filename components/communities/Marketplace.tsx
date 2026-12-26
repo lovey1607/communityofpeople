@@ -432,7 +432,7 @@ export function Marketplace({ initial, lockCity = false, title, all, cityCounts:
             )}
             <p className="cop-note" style={{ marginTop: '2rem', maxWidth: '70ch' }}>
               Every listing links to the organiser’s own channel and shows the date we last checked it. “Unverified” means we found the community but couldn’t confirm activity in the last ~90 days.
-              Spot something wrong? <a href="mailto:contact@communityofemployees.com" style={{ textDecoration: 'underline' }}>Tell us</a>.
+              Spot something wrong? <a href="mailto:hicommunityofpeople@gmail.com" style={{ textDecoration: 'underline' }}>Tell us</a>.
             </p>
           </div>
           {mapOn && view === 'grid' && <MapPanel origin={origin} city={f.city} count={results.length} />}

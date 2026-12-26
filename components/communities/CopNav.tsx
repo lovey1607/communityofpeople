@@ -59,7 +59,7 @@ export function CopFooter() {
       <div className="wrap">
         <span>© 2026 {BRAND.name} · a sibling of <Link href="/teams">Community of Employees</Link></span>
         <span>
-          <Link href="/communities/submit">List a community</Link> · <a href="mailto:contact@communityofemployees.com">Report a listing</a> · <Link href="/legal">Privacy</Link>
+          <Link href="/communities/submit">List a community</Link> · <a href="mailto:hicommunityofpeople@gmail.com">Report a listing</a> · <Link href="/legal">Privacy</Link>
         </span>
       </div>
     </footer>
